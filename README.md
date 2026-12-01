@@ -46,7 +46,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/head-prestige-mp.jpg" alt="Head Prestige MP" width="72" /> | **Head** | Prestige MP | 2023/2024 (Auxetic 2.0) | Bordô escuro brilhante e preto/carbono fosco |
 | <img src="photos/head-radical.jpg" alt="Head Radical" width="72" /> | **Head** | Radical | 2025 (Auxetic 2.0) | Laranja / coral com detalhes em preto |
 | <img src="photos/head-speed-mp.jpg" alt="Head Speed MP" width="72" /> | **Head** | Speed MP | 2026 (Hy-Bor) | Preto-azulado fosco com detalhes assimétricos em branco pérola (lateral esquerda do aro e base do cabo) |
-| _Aguardando foto_ | **Prince** | Ripstick | Mini Raquete Prince Ripstick (SKU 9X511000) | Comprada na Pró Spin em 29/11/2026 (R$ 99,90 no PIX / R$ 111,00). Aguardando foto quando chegar. |
+| <img src="photos/prince-ripstick.jpg" alt="Prince Ripstick" width="72" /> | **Prince** | Ripstick | Mini Raquete Prince Ripstick (SKU 9X511000) | Vermelho-alaranjado brilhante com escrita "Ripstick" em branco na lateral direita do aro e grip vermelho-alaranjado |
 | <img src="photos/solinco-whiteout-v2.jpg" alt="Solinco Whiteout" width="72" /> | **Solinco** | Whiteout | V2 | Branca com detalhes em preto e verde-limão |
 | <img src="photos/tecnifibre-fire.jpg" alt="Tecnifibre Fire" width="72" /> | **Tecnifibre** | Fire | 2025/2026 (Isoflex) | Branca com topo do aro em amarelo neon e detalhes em preto |
 | <img src="photos/tecnifibre-tfight.jpg" alt="Tecnifibre T-Fight" width="72" /> | **Tecnifibre** | T-Fight | 2025 (Isoflex) | Branca brilhante com detalhes em azul, branco e vermelho (tricolor) e preto |

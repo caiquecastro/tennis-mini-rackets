@@ -1,0 +1,85 @@
+# 🎾 Coleção de Mini Raquetes de Tênis
+
+Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini raquetes** de **8 marcas/linhas**.
+
+## Resumo por marca
+
+| Marca | Quantidade |
+| :--- | :---: |
+| **Babolat** | 13 |
+| **Head** | 6 |
+| **US Open** | 3 |
+| **Wilson** | 3 |
+| **Tecnifibre** | 2 |
+| **Dunlop** | 1 |
+| **Prince** | 1 |
+| **Solinco** | 1 |
+| **Total** | **30** |
+
+## 🎯 Lista de desejos prioritária
+
+| Marca | Modelo | Referência | Notas |
+| :--- | :--- | :--- | :--- |
+| **Wilson** | Roland Garros 2025 (Blade RG25) | `WR8445901` | Esgotou no carrinho da Tennispro e na loja oficial de Roland-Garros em 30/11/2026. Monitorar volta ao estoque em ambas e buscar ofertas com preço justo em outras lojas/marketplaces. ([Link 1](https://www.tennispro.es/products/miniraqueta-wilson-roland-garros-2025) · [Link 2](https://store.rolandgarros.com/wilson-x-roland-garros-blade-rg25-mini-racquet-clay.html)) |
+
+## 🗂️ Coleção completa (30 mini raquetes)
+
+| Foto | Marca | Modelo | Edição / Ano | Visual principal |
+| :---: | :--- | :--- | :--- | :--- |
+| <img src="photos/babolat-pure-aero-2019.jpg" alt="Babolat Pure Aero" width="72" /> | **Babolat** | Pure Aero | Gen 7 (2019) | Amarela neon predominante com faixas e detalhes em preto |
+| <img src="photos/babolat-pure-aero-preta-amarela-branca.jpg" alt="Babolat Pure Aero" width="72" /> | **Babolat** | Pure Aero | Gen 8 (2023) | Preta com grafismos geométricos em amarelo neon e branco (faixa branca à esquerda e amarela à direita) |
+| <img src="photos/babolat-pure-aero.jpg" alt="Babolat Pure Aero" width="72" /> | **Babolat** | Pure Aero | Gen 9 (2026) | Cinza-grafite fosco com amarelo neon, preto e logo Babolat branco/prata |
+| <img src="photos/babolat-pure-aero-rafa.jpg" alt="Babolat Pure Aero Rafa" width="72" /> | **Babolat** | Pure Aero Rafa | Rafa (1ª geração / 2021) | Laranja neon no topo do aro, amarelo neon na base e detalhes em rosa/magenta e preto |
+| <img src="photos/babolat-pure-aero-rafa-2023.jpg" alt="Babolat Pure Aero Rafa" width="72" /> | **Babolat** | Pure Aero Rafa | Rafa (2ª geração / 2023) | Amarelo neon no topo, rosa/magenta na base e detalhes em azul-claro e preto |
+| <img src="photos/babolat-pure-drive-2018.jpg" alt="Babolat Pure Drive" width="72" /> | **Babolat** | Pure Drive | 9ª geração (2018) | Azul royal predominante com faixa preta à esquerda, faixa branca à direita e escrita "DRIVE" branca no coração |
+| <img src="photos/babolat-pure-drive-2021.jpg" alt="Babolat Pure Drive" width="72" /> | **Babolat** | Pure Drive | 10ª geração (2021) | Dois tons de azul (azul royal vibrante à esquerda e azul-marinho escuro à direita) |
+| <img src="photos/babolat-pure-drive-2025.jpg" alt="Babolat Pure Drive" width="72" /> | **Babolat** | Pure Drive | 11ª geração (2025) | Azul metálico e azul-marinho escuro com detalhe vermelho no coração e logo Babolat azul-claro |
+| <img src="photos/babolat-pure-drive-wimbledon.jpg" alt="Babolat Pure Drive Wimbledon" width="72" /> | **Babolat** | Pure Drive Wimbledon | Wimbledon | Branca com detalhes em cinza-chumbo e preto |
+| <img src="photos/babolat-pure-drive-wimbledon-escura.jpg" alt="Babolat Pure Drive Wimbledon" width="72" /> | **Babolat** | Pure Drive Wimbledon | Wimbledon (escura) | Grafite/preto fosco com detalhes em dourado-oliva e branco |
+| <img src="photos/babolat-pure-strike-branca-preta-laranja.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 2ª geração (2017 / Project One7) | Branca com faixas assimétricas preta (esquerda) e vermelho-laranja (direita) e traços vermelhos no aro e coração |
+| <img src="photos/babolat-pure-strike-branca.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 3ª geração (2020) | Branca com base do cabo em vermelho-alaranjado e faixas cinza-claro e cinza-escuro no aro |
+| <img src="photos/babolat-pure-strike-metallic-grey.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | Carbon Grey (4ª geração / 2025) | Prata/cinza metálico com faixas vermelho-alaranjado neon e detalhes em preto |
+| <img src="photos/dunlop-fx500.jpg" alt="Dunlop FX 500" width="72" /> | **Dunlop** | FX 500 | Sonic Core / Power Boost+Groove | Azul-marinho, azul-claro e preto |
+| <img src="photos/head-boom-mp.jpg" alt="Head Boom MP" width="72" /> | **Head** | Boom MP | 2026 (Auxetic 2.0 / Hy-Bor) | Azul-celeste fosco com detalhes em preto (topo direito do aro e base do cabo) |
+| <img src="photos/head-extreme-mp.jpg" alt="Head Extreme MP" width="72" /> | **Head** | Extreme MP | 2024 (Auxetic 2.0) | Amarelo neon e pistache (verde-claro) com detalhes em preto |
+| <img src="photos/head-extreme-mp-verde-preto.jpg" alt="Head Extreme MP" width="72" /> | **Head** | Extreme MP | 2026 | Verde-limão brilhante com detalhes em preto (topo direito do aro e base do cabo) |
+| <img src="photos/head-prestige-mp.jpg" alt="Head Prestige MP" width="72" /> | **Head** | Prestige MP | 2023/2024 (Auxetic 2.0) | Bordô escuro brilhante e preto/carbono fosco |
+| <img src="photos/head-radical.jpg" alt="Head Radical" width="72" /> | **Head** | Radical | 2025 (Auxetic 2.0) | Laranja / coral com detalhes em preto |
+| <img src="photos/head-speed-mp.jpg" alt="Head Speed MP" width="72" /> | **Head** | Speed MP | 2026 (Hy-Bor) | Preto-azulado fosco com detalhes assimétricos em branco pérola (lateral esquerda do aro e base do cabo) |
+| _Aguardando foto_ | **Prince** | Ripstick | Mini Raquete Prince Ripstick (SKU 9X511000) | Comprada na Pró Spin em 29/11/2026 (R$ 99,90 no PIX / R$ 111,00). Aguardando foto quando chegar. |
+| <img src="photos/solinco-whiteout-v2.jpg" alt="Solinco Whiteout" width="72" /> | **Solinco** | Whiteout | V2 | Branca com detalhes em preto e verde-limão |
+| <img src="photos/tecnifibre-fire.jpg" alt="Tecnifibre Fire" width="72" /> | **Tecnifibre** | Fire | 2025/2026 (Isoflex) | Branca com topo do aro em amarelo neon e detalhes em preto |
+| <img src="photos/tecnifibre-tfight.jpg" alt="Tecnifibre T-Fight" width="72" /> | **Tecnifibre** | T-Fight | 2025 (Isoflex) | Branca brilhante com detalhes em azul, branco e vermelho (tricolor) e preto |
+| <img src="photos/us-open-blue.jpg" alt="US Open US Open Blue" width="72" /> | **US Open** | US Open Blue | Oficial US Open | Azul-marinho brilhante com faixas azul-claras e brancas |
+| <img src="photos/us-open-green-black.jpg" alt="US Open US Open Green/Black" width="72" /> | **US Open** | US Open Green/Black | Oficial US Open | Verde neon e preto brilhante com listras pretas no aro |
+| <img src="photos/us-open-pink.jpg" alt="US Open US Open Pink" width="72" /> | **US Open** | US Open Pink | Oficial US Open | Rosa/magenta brilhante com faixas rosa-claras e brancas |
+| <img src="photos/wilson-clash-roland-garros.jpg" alt="Wilson Clash Roland Garros" width="72" /> | **Wilson** | Clash Roland Garros | Oficial Roland Garros (azul, cinza e saibro) | Azul-marinho metálico na base, cinza nas laterais (3h e 9h) e laranja-saibro no topo do aro |
+| <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
+| <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
+
+## 🔎 Últimas ofertas inéditas encontradas (18)
+
+| Modelo | Preço | Loja | Região | Encontrada em |
+| :--- | :--- | :--- | :--- | :--- |
+| [Head Boom MP 2022/2024 Mini com capa (UK)](https://www.ebay.com/itm/257871817990) | £20,00 (~R$ 145,36) | eBay | Europa | 2026-11-30 |
+| [Wimbledon x Prince Mini Limited Edition Verde](https://www.ebay.com/itm/227556133354) | £12,99 (~R$ 94,41) | eBay | Europa | 2026-11-30 |
+| [Kit 2 Mini Raquetes Head (Radical 2021 + Boom MP 2022/2024)](https://www.ebay.com/itm/820392638277) | US$ 213,99 (~R$ 1.187,62) | eBay | Ásia | 2026-11-30 |
+| [Babolat 2024 Pure Strike Gen 4 Branca Mini (Ref. 741020)](https://www.ebay.com/itm/397142287362) | R$ 241,13 | eBay | Ásia | 2026-11-30 |
+| [Head 2024 Speed MP Mini (Ref. 289124)](https://www.ebay.com/itm/397142317810) | C$ 67,90 (~R$ 264,50) | eBay | Ásia | 2026-11-30 |
+| [Dunlop 2025 CX200 Mini (Ref. 10351452)](https://www.ebay.com/itm/136569447335) | AU$ 38,99 (~R$ 143,86) | eBay | Ásia | 2026-11-30 |
+| [Babolat Pure Aero Roland Garros 2019 Mini](https://www.vinted.fr/items/10906287858-mini-raquette-de-tennis-tennis) | €15,00 | Vinted | Europa | 2026-11-30 |
+| [Dunlop Biomimetic 500 Mini (preta e verde-limão)](https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/esportes-e-lazer/quadra-e-ao-ar-livre/mini-raquete-dunlop-semi-nova-1379816129) | R$ 70,00 | OLX | Brasil | 2026-11-30 |
+| [Wilson US Open (azul/amarela com W vermelho)](https://www.ebay.com/itm/880106185311) | R$ 94,90 | eBay | Marketplace global | 2026-11-29 |
+| [Dunlop McEnroe X-10 Vintage](https://www.ebay.com/itm/267816034862) | R$ 116,49 | eBay | Marketplace global | 2026-11-29 |
+| [Prince Wimbledon Limited Edition](https://www.ebay.com/itm/366417713117) | R$ 221,94 | eBay | Marketplace global | 2026-11-29 |
+| [Head Graphene Touch Speed MP](https://www.ebay.com/itm/168076199928) | R$ 249,19 | eBay | Marketplace global | 2026-11-29 |
+| [Head Boom MP 2024](https://www.ebay.com/itm/800957363456) | R$ 183,09 | eBay | Marketplace global | 2026-11-29 |
+| [Wilson US Open Clash 2026](https://www.ebay.com/itm/168694960821) | R$ 376,95 | eBay | Marketplace global | 2026-11-29 |
+| [Wilson Clash 100 (preta e vermelha)](https://www.ebay.com/itm/820179257913) | R$ 222,00 | eBay | Marketplace global | 2026-11-29 |
+| [Dunlop CX 200 (2027)](https://www.ebay.com/itm/168826278213) | R$ 199,30 | eBay | Marketplace global | 2026-11-29 |
+| [Head Boom MP Alternate 2026](https://allthingstennis.co.uk/products/head-mini-boom-mp-alternate-model-2026) | £24,99 | All Things Tennis | Reino Unido | 2026-11-29 |
+| [Head Gravity MP 2025](https://www.extreme-tennis.eu/mini-rackets/21693-mini-racket-head-gravity-mp-2025.html) | €25,00 | Extreme Tennis | Europa | 2026-11-29 |
+
+---
+
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 01/12/2026.

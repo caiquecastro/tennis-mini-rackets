@@ -57,10 +57,14 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (18)
+## 🔎 Últimas ofertas inéditas encontradas (22)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Babolat Pure Aero La Decima French Open (2018) Mini](https://www.vinted.fr/items/10968927802-mini-raquettes) | €12,00 | Vinted | Europa | 2026-12-01 |
+| [Babolat 2023 Pure Drive Team Wimbledon Mini (Ref. 192220)](https://www.ebay.com/itm/336604325150) | US$ 38,45 (~R$ 214,12) | eBay | Ásia | 2026-12-01 |
+| [Wilson Roger Federer 2018 Mini Racket Collection (4x Pro Staff RF97, leilão UK)](https://www.ebay.com/itm/880165369260) | £50,00 (~R$ 363,12, leilão) | eBay | Europa | 2026-12-01 |
+| [Wilson Roger Federer 2018 Mini Racket Collection #1385/1500 (4x Pro Staff RF97)](https://www.ebay.com/itm/407347444832) | US$ 350,00 (~R$ 1.949,12) | eBay | EUA | 2026-12-01 |
 | [Head Boom MP 2022/2024 Mini com capa (UK)](https://www.ebay.com/itm/257871817990) | £20,00 (~R$ 145,36) | eBay | Europa | 2026-11-30 |
 | [Wimbledon x Prince Mini Limited Edition Verde](https://www.ebay.com/itm/227556133354) | £12,99 (~R$ 94,41) | eBay | Europa | 2026-11-30 |
 | [Kit 2 Mini Raquetes Head (Radical 2021 + Boom MP 2022/2024)](https://www.ebay.com/itm/820392638277) | US$ 213,99 (~R$ 1.187,62) | eBay | Ásia | 2026-11-30 |

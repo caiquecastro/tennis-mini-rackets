@@ -57,10 +57,18 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (25)
+## 🔎 Últimas ofertas inéditas encontradas (33)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Prince O3 White Mini (10", usada)](https://www.ebay.com/itm/206606981057) | £14,99 (~R$ 109,04) | eBay | Europa | 2026-12-03 |
+| [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 2025)](https://www.vinted.fr/items/11048034192-mini-raquetas-dunlop-tenis) | €50,00 | Vinted | Europa | 2026-12-03 |
+| [Dunlop FX 500 Mini (geração anterior, azul royal/preto, grip preto)](https://www.vinted.fr/items/10925519296-mini-raqueta-dunlop-fx-500) | €14,00 | Vinted | Europa | 2026-12-03 |
+| [Dunlop CX 200 2024 Mini (vermelha, grip branco)](https://www.vinted.fr/items/10925611260-mini-raqueta-dunlop-cx-200-2024) | €14,00 | Vinted | Europa | 2026-12-03 |
+| [Babolat Pure Strike Gen 4 (2024) Branca/Vermelha Mini](https://www.vinted.fr/items/11047811626-mini-raqueta-babolat) | €16,00 | Vinted | Europa | 2026-12-03 |
+| [Prince Miniature Tennis Racquet 10" Promotional Display (preta/prata, sem cordas)](https://www.ebay.com/itm/377131711917) | US$ 19,95 (~R$ 111,52) | eBay | EUA | 2026-12-03 |
+| [Babolat Pure Drive 107 Mini (azul-marinho/azul-claro, grip branco) + Copo US Open 2025 Honey Deuce](https://www.ebay.com/itm/800686903209) | US$ 55,00 (~R$ 307,44) | eBay | EUA | 2026-12-03 |
+| [Babolat Pure Strike 100 Gen 4 (2024) Branca/Vermelha Mini (Ref. 741020)](https://jp.mercari.com/item/m46158081145) | ¥4.000 (~R$ 147,53) | Mercari Japão | Ásia | 2026-12-03 |
 | [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU)](https://www.nettenco.com/product-page/wilson-x-roland-garros-blade-rg25-mini-racquet-clay-25-cm-accessories) | US$ 89,99 | Netten | Internacional | 2026-12-03 |
 | [Babolat Pure Drive Wimbledon Roxa/Branca Mini (edição Babolat PLAY, 10")](https://www.ebay.com/itm/358381682653) | £12,00 (~R$ 87,29) | eBay | Europa | 2026-12-02 |
 | [Babolat 2024 Pure Drive Team Wimbledon Branca/Azul-Marinho Mini (Ref. 208646)](https://www.ebay.com/itm/336604342229) | US$ 38,49 (~R$ 215,08) | eBay | Ásia | 2026-12-02 |

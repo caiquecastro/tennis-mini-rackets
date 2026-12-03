@@ -21,6 +21,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | Marca | Modelo | Referência | Notas |
 | :--- | :--- | :--- | :--- |
 | **Wilson** | Roland Garros 2025 (Blade RG25) | `WR8445901` | Esgotou no carrinho da Tennispro e na loja oficial de Roland-Garros em 30/11/2026. Monitorar volta ao estoque em ambas e buscar ofertas com preço justo em outras lojas/marketplaces. ([Link 1](https://www.tennispro.es/products/miniraqueta-wilson-roland-garros-2025) · [Link 2](https://store.rolandgarros.com/wilson-x-roland-garros-blade-rg25-mini-racquet-clay.html)) |
+| **Head** | Boom MP 2024 Alternate | `289134` | Esgotada ("Back soon") na Extreme Tennis por €25,00 (de €29,90) em 03/12/2026. Monitorar volta ao estoque na Extreme Tennis e buscar em outras lojas/marketplaces pelo código Head 289134. ([Link 1](https://www.extreme-tennis.eu/mini-rackets/18910-mini-racket-head-boom-mp-2024-alternate.html)) |
 
 ## 🗂️ Coleção completa (30 mini raquetes)
 

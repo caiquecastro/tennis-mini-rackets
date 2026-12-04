@@ -58,10 +58,16 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (33)
+## 🔎 Últimas ofertas inéditas encontradas (39)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Head Boom MP 2024 Auxetic Mini com capa (Ref. 289144, ~10")](https://www.ebay.com/itm/267676611580) | US$ 37,95 (~R$ 215,13) | eBay | EUA | 2026-12-04 |
+| [Head Gravity MP 2025 Auxetic Mini (Ref. 289145, ~10")](https://www.ebay.com/itm/227353414109) | US$ 37,95 (~R$ 215,13) | eBay | EUA | 2026-12-04 |
+| [Prince Wimbledon Limited Edition Verde Mini (usada, UK)](https://www.ebay.com/itm/257812440860) | £18,59 (~R$ 136,70) | eBay | Europa | 2026-12-04 |
+| [Dunlop FX 500 2025 Mini (Ref. 10336477, azul vibrante/grip preto, 25,5 cm)](https://www.ebay.com/itm/167337083306) | US$ 39,51 (~R$ 223,97) | eBay | Ásia | 2026-12-04 |
+| [Dunlop 2025 FX500 / CX200 Mini (seleção de modelo, 25,5 cm)](https://www.ebay.com/itm/168406494323) | US$ 38,61 (~R$ 218,87) | eBay | Ásia | 2026-12-04 |
+| [Babolat Pure Strike Gen 4 (2024) Branca/Vermelha Mini (Ref. 741020-100)](https://item.rakuten.co.jp/amuse37/100019999/) | ¥5.800 (~R$ 214) | Rakuten Japão | Ásia | 2026-12-04 |
 | [Prince O3 White Mini (10", usada)](https://www.ebay.com/itm/206606981057) | £14,99 (~R$ 109,04) | eBay | Europa | 2026-12-03 |
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 2025)](https://www.vinted.fr/items/11048034192-mini-raquetas-dunlop-tenis) | €50,00 | Vinted | Europa | 2026-12-03 |
 | [Dunlop FX 500 Mini (geração anterior, azul royal/preto, grip preto)](https://www.vinted.fr/items/10925519296-mini-raqueta-dunlop-fx-500) | €14,00 | Vinted | Europa | 2026-12-03 |
@@ -86,9 +92,9 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | [Babolat Pure Aero Roland Garros 2019 Mini](https://www.vinted.fr/items/10906287858-mini-raquette-de-tennis-tennis) | €15,00 | Vinted | Europa | 2026-11-30 |
 | [Dunlop Biomimetic 500 Mini (preta e verde-limão)](https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/esportes-e-lazer/quadra-e-ao-ar-livre/mini-raquete-dunlop-semi-nova-1379816129) | R$ 70,00 | OLX | Brasil | 2026-11-30 |
 | [Wilson US Open (azul/amarela com W vermelho)](https://www.ebay.com/itm/880106185311) | R$ 94,90 | eBay | Marketplace global | 2026-11-29 |
-| [Dunlop McEnroe X-10 Vintage](https://www.ebay.com/itm/267816034862) | R$ 116,49 | eBay | Marketplace global | 2026-11-29 |
+| [Dunlop McEnroe X-10 Vintage](https://www.ebay.com/itm/267816034862) | R$ 101,13 | eBay | Marketplace global | 2026-11-29 |
 | [Prince Wimbledon Limited Edition](https://www.ebay.com/itm/366417713117) | R$ 221,94 | eBay | Marketplace global | 2026-11-29 |
-| [Head Graphene Touch Speed MP](https://www.ebay.com/itm/168076199928) | R$ 249,19 | eBay | Marketplace global | 2026-11-29 |
+| [Head Graphene Touch Speed MP](https://www.ebay.com/itm/168076199928) | R$ 229,08 | eBay | Marketplace global | 2026-11-29 |
 | [Head Boom MP 2024](https://www.ebay.com/itm/800957363456) | R$ 183,09 | eBay | Marketplace global | 2026-11-29 |
 | [Wilson US Open Clash 2026](https://www.ebay.com/itm/168694960821) | R$ 376,95 | eBay | Marketplace global | 2026-11-29 |
 | [Wilson Clash 100 (preta e vermelha)](https://www.ebay.com/itm/820179257913) | R$ 222,00 | eBay | Marketplace global | 2026-11-29 |
@@ -98,4 +104,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 03/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 04/12/2026.

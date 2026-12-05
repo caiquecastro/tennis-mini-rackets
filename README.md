@@ -58,10 +58,16 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (39)
+## 🔎 Últimas ofertas inéditas encontradas (45)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Wilson Pro Staff RF97 Autograph 2018 Mini Racket (lacrada na caixa, leilão)](https://jp.mercari.com/item/m21457702672) | ¥5.000 (~R$ 187,50, leilão) | Mercari Japão | Ásia | 2026-12-05 |
+| [Dunlop SX 300 Mini Racket (Ref. 10298515, preta/amarela, grip preto)](https://www.m1tennis.com/se/dunlop-sx-300-mini-racket-10298515-241738.html) | €15,00 | M1 Tennis | Europa | 2026-12-05 |
+| [Dunlop SX 300 Mini (amarela/preta, grip branco, nova com etiqueta)](https://www.vinted.fr/items/9297649570-mini-raquette-tennis-dunlop) | €25,00 | Vinted | Europa | 2026-12-05 |
+| [Head Extreme Mini (geração clássica amarela/branca, ~23 cm, com capa original)](https://www.vinted.fr/items/10217214106-mini-raquette-officielle-et-authentique-head) | €22,00 | Vinted | Europa | 2026-12-05 |
+| [Babolat Pure Drive Team Wimbledon 2024 Mini (Ref. 741021 / SKU 208646, grip branco, leilão DE)](https://www.ebay.com/itm/407407762067) | €1,00 (~R$ 6,18, leilão) | eBay | Europa | 2026-12-05 |
+| [Prince x Wimbledon Limited Edition Roxa Mini (~10" / 25 cm, UK)](https://www.ebay.com/itm/178206671355) | £14,99 (~R$ 111,06) | eBay | Europa | 2026-12-05 |
 | [Head Boom MP 2024 Auxetic Mini com capa (Ref. 289144, ~10")](https://www.ebay.com/itm/267676611580) | US$ 37,95 (~R$ 215,13) | eBay | EUA | 2026-12-04 |
 | [Head Gravity MP 2025 Auxetic Mini (Ref. 289145, ~10")](https://www.ebay.com/itm/227353414109) | US$ 37,95 (~R$ 215,13) | eBay | EUA | 2026-12-04 |
 | [Prince Wimbledon Limited Edition Verde Mini (usada, UK)](https://www.ebay.com/itm/257812440860) | £18,59 (~R$ 136,70) | eBay | Europa | 2026-12-04 |
@@ -104,4 +110,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 04/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 05/12/2026.

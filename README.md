@@ -58,10 +58,17 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (45)
+## 🔎 Últimas ofertas inéditas encontradas (52)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Head Boom MP 2022/2024 Auxetic Mini com capa (preta/azul-petróleo, EUA)](https://www.ebay.com/itm/257841556646) | US$ 29,99 (~R$ 171,08) | eBay | EUA | 2026-12-06 |
+| [Wilson Clash v1 Mini Racket (preta/vermelha, nova na caixa, UK)](https://www.ebay.co.uk/itm/900147095034) | £25,00 | eBay | Europa | 2026-12-06 |
+| [Babolat AeroPro Drive Roland Garros Mini (preta/amarela/magenta, grip branco, ~25-26 cm)](https://www.vinted.fr/items/11078341163-mini-racchetta-tennis-babolat-aeropro-roland-garros-da-collezione) | €15,00 | Vinted | Europa | 2026-12-06 |
+| [Head Speed Pro 2018 (Graphene 360) Mini com capa (leilão)](https://jp.mercari.com/item/m14477607731) | ¥5.000 (~R$ 188,25, leilão) | Mercari Japão | Ásia | 2026-12-06 |
+| [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, novas no plástico, 25,5 cm)](https://jp.mercari.com/item/m48046345820) | ¥8.199 (~R$ 308,70) | Mercari Japão | Ásia | 2026-12-06 |
+| [Head Instinct MP (Graphene XT) Mini com capa (promocional, nova)](https://jp.mercari.com/item/m58692363605) | ¥10.000 (~R$ 376,51) | Mercari Japão | Ásia | 2026-12-06 |
+| [Head Speed Pro (Graphene XT / cordas verde-limão) Mini com capa (promocional, nova)](https://jp.mercari.com/item/m14664259072) | ¥10.000 (~R$ 376,51) | Mercari Japão | Ásia | 2026-12-06 |
 | [Wilson Pro Staff RF97 Autograph 2018 Mini Racket (lacrada na caixa, leilão)](https://jp.mercari.com/item/m21457702672) | ¥5.000 (~R$ 187,50, leilão) | Mercari Japão | Ásia | 2026-12-05 |
 | [Dunlop SX 300 Mini Racket (Ref. 10298515, preta/amarela, grip preto)](https://www.m1tennis.com/se/dunlop-sx-300-mini-racket-10298515-241738.html) | €15,00 | M1 Tennis | Europa | 2026-12-05 |
 | [Dunlop SX 300 Mini (amarela/preta, grip branco, nova com etiqueta)](https://www.vinted.fr/items/9297649570-mini-raquette-tennis-dunlop) | €25,00 | Vinted | Europa | 2026-12-05 |
@@ -110,4 +117,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 05/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 06/12/2026.

@@ -22,6 +22,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | :--- | :--- | :--- | :--- |
 | **Wilson** | Roland Garros 2025 (Blade RG25) | `WR8445901` | Esgotou no carrinho da Tennispro e na loja oficial de Roland-Garros em 30/11/2026. Monitorar volta ao estoque em ambas e buscar ofertas com preço justo em outras lojas/marketplaces. ([Link 1](https://www.tennispro.es/products/miniraqueta-wilson-roland-garros-2025) · [Link 2](https://store.rolandgarros.com/wilson-x-roland-garros-blade-rg25-mini-racquet-clay.html)) |
 | **Head** | Boom MP 2024 Alternate | `289134` | Esgotada ("Back soon") na Extreme Tennis por €25,00 (de €29,90) em 03/12/2026. Monitorar volta ao estoque na Extreme Tennis e buscar em outras lojas/marketplaces pelo código Head 289134. ([Link 1](https://www.extreme-tennis.eu/mini-rackets/18910-mini-racket-head-boom-mp-2024-alternate.html)) |
+| **Solinco** | Whiteout V1 (9") | — | Buscar apenas em marketplaces de usados/colecionadores (eBay, Mercado Livre, Mercari EUA/Japão, Vinted, Poshmark, OLX, Enjoei, Facebook Marketplace) com foto real da peça. Descartar a V2 (que traz "WHITEOUT \| V2" no coração e "ARCH-2 CONSTRUCTION" no aro — a loja oficial da Solinco usa título "V1" mas vende a V2 sob o SKU 8613049467015). |
 
 ## 🗂️ Coleção completa (30 mini raquetes)
 

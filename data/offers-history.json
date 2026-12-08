@@ -61,9 +61,22 @@
     "store": "Netten",
     "region": "Internacional",
     "price": "US$ 89,99",
-    "status": "reported",
+    "status": "cancelled_out_of_stock",
+    "notes": "Pedido cancelado por falta de produto (estoque fantasma); mesmo vendedor da conta Nettcourt no eBay Hong Kong.",
     "first_seen_at": "2026-12-03T09:19:49-03:00",
-    "last_seen_at": "2026-12-08T12:15:00-03:00"
+    "last_seen_at": "2026-12-08T14:00:00-03:00"
+  },
+  {
+    "url": "https://www.ebay.com/itm/116758967097",
+    "title": "Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)",
+    "brand": "Wilson",
+    "store": "eBay (Nettcourt)",
+    "region": "Ásia",
+    "price": "US$ 119,99",
+    "status": "cancelled_out_of_stock",
+    "notes": "Mesmo vendedor da Netten (Hong Kong); ignorar por estoque fantasma.",
+    "first_seen_at": "2026-12-08T14:00:00-03:00",
+    "last_seen_at": "2026-12-08T14:00:00-03:00"
   },
   {
     "url": "https://www.ebay.com/itm/407347444832",

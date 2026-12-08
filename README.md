@@ -20,7 +20,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 | Marca | Modelo | Referência | Notas |
 | :--- | :--- | :--- | :--- |
-| **Wilson** | Roland Garros 2025 (Blade RG25) | `WR8445901` | Esgotou no carrinho da Tennispro e na loja oficial de Roland-Garros em 30/11/2026. Monitorar volta ao estoque em ambas e buscar ofertas com preço justo em outras lojas/marketplaces. ([Link 1](https://www.tennispro.es/products/miniraqueta-wilson-roland-garros-2025) · [Link 2](https://store.rolandgarros.com/wilson-x-roland-garros-blade-rg25-mini-racquet-clay.html)) |
+| **Wilson** | Roland Garros 2025 (Blade RG25) | `WR8445901` | Esgotou na Tennispro e na loja oficial de Roland-Garros em 30/11/2026. Ignorar Netten (nettenco.com) e sua loja irmã Nettcourt no eBay Hong Kong (mesmo vendedor, estoque fantasma — pedido cancelado por falta de produto em 08/12/2026). Monitorar volta ao estoque na Tennispro/Roland-Garros e buscar ofertas reais de outros vendedores pelo código WR8445901 / WR8445901001-TU. ([Link 1](https://www.tennispro.es/products/miniraqueta-wilson-roland-garros-2025) · [Link 2](https://store.rolandgarros.com/wilson-x-roland-garros-blade-rg25-mini-racquet-clay.html)) |
 | **Head** | Boom MP 2024 Alternate | `289134` | Esgotada ("Back soon") na Extreme Tennis por €25,00 (de €29,90) em 03/12/2026. Monitorar volta ao estoque na Extreme Tennis e buscar em outras lojas/marketplaces pelo código Head 289134. ([Link 1](https://www.extreme-tennis.eu/mini-rackets/18910-mini-racket-head-boom-mp-2024-alternate.html)) |
 | **Solinco** | Whiteout V1 (9") | — | Buscar apenas em marketplaces de usados/colecionadores (eBay, Mercado Livre, Mercari EUA/Japão, Vinted, Poshmark, OLX, Enjoei, Facebook Marketplace) com foto real da peça. Descartar a V2 (que traz "WHITEOUT \| V2" no coração e "ARCH-2 CONSTRUCTION" no aro — a loja oficial da Solinco usa título "V1" mas vende a V2 sob o SKU 8613049467015). |
 
@@ -59,7 +59,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (61)
+## 🔎 Últimas ofertas inéditas encontradas (60)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
@@ -68,7 +68,6 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | [Dunlop CX 200 2024 Mini (vermelha, grip branco, republicada)](https://www.vinted.fr/items/11137217890-mini-raqueta-dunlop-cx200-2024) | €14,00 | Vinted | Europa | 2026-12-08 |
 | [Dunlop FX 500 Mini (geração anterior, azul royal/preto, grip preto, republicada)](https://www.vinted.fr/items/11137148373-mini-raqueta-dunlop-fx500) | €14,00 | Vinted | Europa | 2026-12-08 |
 | [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, 25,5 cm, venda avulsa possível)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥8.100 (~R$ 304) | Yahoo! Flea Market | Ásia | 2026-12-08 |
-| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU)](https://www.nettenco.com/product-page/wilson-x-roland-garros-blade-rg25-mini-racquet-clay-25-cm-accessories) | US$ 89,99 | Netten | Internacional | 2026-12-03 |
 | [Wilson Roger Federer 2018 Mini Racket Collection #1385/1500 (4x Pro Staff RF97)](https://www.ebay.com/itm/407347444832) | US$ 300,00 (~R$ 1.705,20) | eBay | EUA | 2026-12-01 |
 | [Wilson Limited Edition Mini Racket Shibuya (渋谷限定, lacrada na caixa, Japão)](https://paypayfleamarket.yahoo.co.jp/item/z668429458) | ¥8.800 (~R$ 331) | Yahoo! Flea Market | Ásia | 2026-12-07 |
 | [Head Radical Pro (Graphene Touch/360, cinza/preta/laranja, 25 cm, com capa HEAD)](https://www.vinted.fr/items/10357059220-mini-raquette-decoration-de-tennis-head-radical-pro-plus-housse-neuve) | €16,00 | Vinted | Europa | 2026-12-07 |

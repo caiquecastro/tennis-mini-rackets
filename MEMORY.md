@@ -4,6 +4,7 @@ Este repositório serve como memória versionada da coleção de mini raquetes d
 
 ## Preferências de busca
 - **Frequência:** diária às **12h00** (horário de Brasília — `America/Sao_Paulo`).
+- **SearchAPI (2x por semana):** às **segundas e quintas-feiras**, varredura estruturada complementar (5 buscas por rodada: eBay EUA/UK recém-listados, lista de desejos no eBay e Google Shopping para descoberta de novas lojas). Nos demais dias, apenas navegador e busca web.
 - **Notificações:** enviar resumo todos os dias no chat, mesmo quando não houver novidades.
 - **Escopo geográfico e canais:**
   - **Brasil:** Pró Spin, Mercado Livre, OLX, Enjoei, Amazon Brasil e lojas especializadas em tênis.

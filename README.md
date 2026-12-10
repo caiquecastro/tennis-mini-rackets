@@ -59,10 +59,13 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (62)
+## 🔎 Últimas ofertas inéditas encontradas (65)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Wilson Roger Federer 2017 Mini Racket Collection (4x Pro Staff RF97 + base expositora, 1.000 peças)](https://www.vinted.fr/items/9763312372-wilson-pro-staff-rf-97-mini-racket-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
+| [Wilson Roger Federer 2018 Mini Racket Collection (4x Pro Staff RF97, 1.500 peças)](https://www.vinted.fr/items/9763291281-wilson-mini-racket-rf97-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
+| [Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, UK)](https://www.ebay.com/itm/267839493489) | £75,00 (~R$ 555,68) | eBay | Europa | 2026-12-10 |
 | [Lot of 2 Babolat Pure Drive Wimbledon Clássica (preta/branca/verde, grip branco no plástico, 25,5 cm)](https://www.ebay.com/itm/128210767361) | US$ 64,99 (~R$ 371,53) | eBay | EUA | 2026-12-09 |
 | [Dunlop SX 300 Tour Mini (preta/amarela, grip preto no plástico, nova com etiqueta)](https://www.vinted.fr/items/10350930316-mini-raqueta-dunlop) | €11,00 | Vinted | Europa | 2026-12-08 |
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 grip branco)](https://www.vinted.fr/items/11128645247-mini-raquetas-dunlop) | €48,00 | Vinted | Europa | 2026-12-08 |
@@ -128,4 +131,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 09/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 10/12/2026.

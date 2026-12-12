@@ -59,11 +59,15 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (66)
+## 🔎 Últimas ofertas inéditas encontradas (68)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Dunlop Srixon CX 200 Mini (preta fosca/vermelha, grip preto, ATP Finals)](https://www.vinted.fr/items/11157413218-mini-racchetta-da-tennis) | €30,00 | Vinted | Europa | 2026-12-12 |
+| [Dunlop Mini Laranja/Preta (grip branco, colecionável)](https://www.vinted.fr/items/9732796657-mini-raqueta-de-tenis-coleccionable) | €15,00 | Vinted | Europa | 2026-12-12 |
 | [Head Boom MP 2024 Alternate Mini com capa (Ref. 289134, lista de desejos)](https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html) | €25,95 | Racket-Sports.de | Europa | 2026-12-11 |
+| [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, 25,5 cm, venda avulsa possível)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥8.000 (~R$ 300) | Yahoo! Flea Market | Ásia | 2026-12-08 |
+| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 | eBay (Nettcourt) | Ásia | 2026-12-08 |
 | [Wilson Roger Federer 2017 Mini Racket Collection (4x Pro Staff RF97 + base expositora, 1.000 peças)](https://www.vinted.fr/items/9763312372-wilson-pro-staff-rf-97-mini-racket-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
 | [Wilson Roger Federer 2018 Mini Racket Collection (4x Pro Staff RF97, 1.500 peças)](https://www.vinted.fr/items/9763291281-wilson-mini-racket-rf97-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
 | [Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, UK)](https://www.ebay.com/itm/267839493489) | £75,00 (~R$ 555,68) | eBay | Europa | 2026-12-10 |
@@ -72,8 +76,6 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 grip branco)](https://www.vinted.fr/items/11128645247-mini-raquetas-dunlop) | €48,00 | Vinted | Europa | 2026-12-08 |
 | [Dunlop CX 200 2024 Mini (vermelha, grip branco, republicada)](https://www.vinted.fr/items/11137217890-mini-raqueta-dunlop-cx200-2024) | €14,00 | Vinted | Europa | 2026-12-08 |
 | [Dunlop FX 500 Mini (geração anterior, azul royal/preto, grip preto, republicada)](https://www.vinted.fr/items/11137148373-mini-raqueta-dunlop-fx500) | €14,00 | Vinted | Europa | 2026-12-08 |
-| [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, 25,5 cm, venda avulsa possível)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥8.100 (~R$ 304) | Yahoo! Flea Market | Ásia | 2026-12-08 |
-| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 | eBay (Nettcourt) | Ásia | 2026-12-08 |
 | [Wilson Roger Federer 2018 Mini Racket Collection #1385/1500 (4x Pro Staff RF97)](https://www.ebay.com/itm/407347444832) | US$ 300,00 (~R$ 1.705,20) | eBay | EUA | 2026-12-01 |
 | [Wilson Limited Edition Mini Racket Shibuya (渋谷限定, lacrada na caixa, Japão)](https://paypayfleamarket.yahoo.co.jp/item/z668429458) | ¥8.800 (~R$ 331) | Yahoo! Flea Market | Ásia | 2026-12-07 |
 | [Head Radical Pro (Graphene Touch/360, cinza/preta/laranja, 25 cm, com capa HEAD)](https://www.vinted.fr/items/10357059220-mini-raquette-decoration-de-tennis-head-radical-pro-plus-housse-neuve) | €16,00 | Vinted | Europa | 2026-12-07 |
@@ -132,4 +134,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 11/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 12/12/2026.

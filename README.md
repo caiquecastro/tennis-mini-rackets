@@ -59,10 +59,11 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (68)
+## 🔎 Últimas ofertas inéditas encontradas (69)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Head Boom MP Alternate 2026 Mini (Ref. 289385, lavanda/branco, 25 cm)](https://www.stringersworld.com/product/head-mini-boom-mp-alternate-tennis-racket-model-2026/) | £25,00 | Stringers' World | Reino Unido | 2026-12-13 |
 | [Dunlop Srixon CX 200 Mini (preta fosca/vermelha, grip preto, ATP Finals)](https://www.vinted.fr/items/11157413218-mini-racchetta-da-tennis) | €30,00 | Vinted | Europa | 2026-12-12 |
 | [Dunlop Mini Laranja/Preta (grip branco, colecionável)](https://www.vinted.fr/items/9732796657-mini-raqueta-de-tenis-coleccionable) | €15,00 | Vinted | Europa | 2026-12-12 |
 | [Head Boom MP 2024 Alternate Mini com capa (Ref. 289134, lista de desejos)](https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html) | €25,95 | Racket-Sports.de | Europa | 2026-12-11 |
@@ -134,4 +135,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 12/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 13/12/2026.

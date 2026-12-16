@@ -59,14 +59,15 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (73)
+## 🔎 Últimas ofertas inéditas encontradas (74)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Dunlop FX 500 Mini — cartela oficial ATP \| Dunlop (azul-marinho/azul-claro, grip preto, lacrada)](https://www.vinted.fr/items/11217871200-mini-racchetta) | €25,00 | Vinted | Europa | 2026-12-16 |
 | [Dunlop x Davis Cup Mini Racket (verde/preta, cordas brancas, grip preto, nova com etiqueta)](https://www.vinted.fr/items/11218283807-mini-racchetta) | €20,00 | Vinted | Europa | 2026-12-15 |
+| [Babolat Pure Aero French Open / Roland Garros (2016/2017, azul-marinho/saibro/amarelo, grip branco, 25 cm)](https://www.vinted.fr/items/11211678061-raqueta-exposicion-babolat-rafael-nadal) | €20,00 (caiu de €25,00) | Vinted | Europa | 2026-12-14 |
 | [Babolat Pure Strike 100 Gen 4 (2024) Branca/Vermelha Mini (Ref. 741020 / SKU 208120)](https://www.ebay.com/itm/920207918956) | US$ 76,99 (+ US$ 25,00 frete) | eBay | EUA | 2026-12-14 |
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 Srixon preta/vermelha + FX 500 grip branco, republicado)](https://www.vinted.fr/items/11203693342-5-mini-raquetas-dunlop) | €48,00 | Vinted | Europa | 2026-12-14 |
-| [Babolat Pure Aero French Open / Roland Garros (2016/2017, azul-marinho/saibro/amarelo, grip branco, 25 cm)](https://www.vinted.fr/items/11211678061-raqueta-exposicion-babolat-rafael-nadal) | €25,00 | Vinted | Europa | 2026-12-14 |
 | [Head Boom MP Alternate 2026 Mini (Ref. 289385, lavanda/branco, 25 cm)](https://www.stringersworld.com/product/head-mini-boom-mp-alternate-tennis-racket-model-2026/) | £25,00 | Stringers' World | Reino Unido | 2026-12-13 |
 | [Dunlop Mini Laranja/Preta (grip branco, colecionável)](https://www.vinted.fr/items/9732796657-mini-raqueta-de-tenis-coleccionable) | €15,00 | Vinted | Europa | 2026-12-12 |
 | [Dunlop Srixon CX 200 Mini (preta fosca/vermelha, grip preto, ATP Finals)](https://www.vinted.fr/items/11157413218-mini-racchetta-da-tennis) | €30,00 | Vinted | Europa | 2026-12-12 |
@@ -139,4 +140,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 15/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 16/12/2026.

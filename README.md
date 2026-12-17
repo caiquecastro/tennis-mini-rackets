@@ -59,10 +59,11 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (74)
+## 🔎 Últimas ofertas inéditas encontradas (75)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Wilson Roger Federer 2017 Limited Edition RF97 Mini Racket Display Set (4x Pro Staff RF97, lacrado na caixa)](https://www.ebay.com/itm/147732705186) | US$ 350,00 (~R$ 2.019, ou Melhor Oferta) | eBay | EUA | 2026-12-17 |
 | [Dunlop FX 500 Mini — cartela oficial ATP \| Dunlop (azul-marinho/azul-claro, grip preto, lacrada)](https://www.vinted.fr/items/11217871200-mini-racchetta) | €25,00 | Vinted | Europa | 2026-12-16 |
 | [Dunlop x Davis Cup Mini Racket (verde/preta, cordas brancas, grip preto, nova com etiqueta)](https://www.vinted.fr/items/11218283807-mini-racchetta) | €20,00 | Vinted | Europa | 2026-12-15 |
 | [Babolat Pure Aero French Open / Roland Garros (2016/2017, azul-marinho/saibro/amarelo, grip branco, 25 cm)](https://www.vinted.fr/items/11211678061-raqueta-exposicion-babolat-rafael-nadal) | €20,00 (caiu de €25,00) | Vinted | Europa | 2026-12-14 |
@@ -76,7 +77,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | [Wilson Roger Federer 2018 Mini Racket Collection (4x Pro Staff RF97, 1.500 peças)](https://www.vinted.fr/items/9763291281-wilson-mini-racket-rf97-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
 | [Wilson Roger Federer 2017 Mini Racket Collection (4x Pro Staff RF97 + base expositora, 1.000 peças)](https://www.vinted.fr/items/9763312372-wilson-pro-staff-rf-97-mini-racket-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
 | [Lot of 2 Babolat Pure Drive Wimbledon Clássica (preta/branca/verde, grip branco no plástico, 25,5 cm)](https://www.ebay.com/itm/128210767361) | US$ 64,99 (~R$ 371,53) | eBay | EUA | 2026-12-09 |
-| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (mesmo vendedor da Netten; 2 disponíveis; acompanhar após reembolso) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
+| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (mesmo vendedor da Netten; acompanhar após reembolso) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
 | [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, 25,5 cm, venda avulsa possível)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥8.000 (~R$ 300) | Yahoo! Flea Market | Ásia | 2026-12-08 |
 | [Dunlop FX 500 Mini (geração anterior, azul royal/preto, grip preto, republicada)](https://www.vinted.fr/items/11137148373-mini-raqueta-dunlop-fx500) | €14,00 | Vinted | Europa | 2026-12-08 |
 | [Dunlop CX 200 2024 Mini (vermelha, grip branco, republicada)](https://www.vinted.fr/items/11137217890-mini-raqueta-dunlop-cx200-2024) | €14,00 | Vinted | Europa | 2026-12-08 |
@@ -140,4 +141,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 16/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 17/12/2026.

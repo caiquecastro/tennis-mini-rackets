@@ -1,6 +1,6 @@
 # 🎾 Coleção de Mini Raquetes de Tênis
 
-Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini raquetes** de **8 marcas/linhas**.
+Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini raquetes** de **8 marcas/linhas**.
 
 ## Resumo por marca
 
@@ -10,11 +10,11 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | **Head** | 6 |
 | **US Open** | 3 |
 | **Wilson** | 3 |
+| **Dunlop** | 2 |
 | **Tecnifibre** | 2 |
-| **Dunlop** | 1 |
 | **Prince** | 1 |
 | **Solinco** | 1 |
-| **Total** | **30** |
+| **Total** | **31** |
 
 ## 🎯 Lista de desejos prioritária
 
@@ -24,7 +24,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | **Head** | Boom MP 2024 Alternate | `289134` | Esgotada ("Back soon") na Extreme Tennis por €25,00 (de €29,90) em 03/12/2026. Monitorar volta ao estoque na Extreme Tennis e buscar em outras lojas/marketplaces pelo código Head 289134. ([Link 1](https://www.extreme-tennis.eu/mini-rackets/18910-mini-racket-head-boom-mp-2024-alternate.html)) |
 | **Solinco** | Whiteout V1 (9") | — | Buscar apenas em marketplaces de usados/colecionadores (eBay, Mercado Livre, Mercari EUA/Japão, Vinted, Poshmark, OLX, Enjoei, Facebook Marketplace) com foto real da peça. Descartar a V2 (que traz "WHITEOUT \| V2" no coração e "ARCH-2 CONSTRUCTION" no aro — a loja oficial da Solinco usa título "V1" mas vende a V2 sob o SKU 8613049467015). |
 
-## 🗂️ Coleção completa (30 mini raquetes)
+## 🗂️ Coleção completa (31 mini raquetes)
 
 | Foto | Marca | Modelo | Edição / Ano | Visual principal |
 | :---: | :--- | :--- | :--- | :--- |
@@ -41,6 +41,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **30 mini
 | <img src="photos/babolat-pure-strike-branca-preta-laranja.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 2ª geração (2017 / Project One7) | Branca com faixas assimétricas preta (esquerda) e vermelho-laranja (direita) e traços vermelhos no aro e coração |
 | <img src="photos/babolat-pure-strike-branca.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 3ª geração (2020) | Branca com base do cabo em vermelho-alaranjado e faixas cinza-claro e cinza-escuro no aro |
 | <img src="photos/babolat-pure-strike-metallic-grey.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | Carbon Grey (4ª geração / 2025) | Prata/cinza metálico com faixas vermelho-alaranjado neon e detalhes em preto |
+| <img src="photos/dunlop-biomimetic-500.jpg" alt="Dunlop Biomimetic 500" width="72" /> | **Dunlop** | Biomimetic 500 | Biomimetic (2011 / HM6 Carbon & Aeroskin) | Preta com detalhes em amarelo-limão e grafismo colmeia cinza no topo do aro |
 | <img src="photos/dunlop-fx500.jpg" alt="Dunlop FX 500" width="72" /> | **Dunlop** | FX 500 | Sonic Core / Power Boost+Groove | Azul-marinho, azul-claro e preto |
 | <img src="photos/head-boom-mp.jpg" alt="Head Boom MP" width="72" /> | **Head** | Boom MP | 2026 (Auxetic 2.0 / Hy-Bor) | Azul-celeste fosco com detalhes em preto (topo direito do aro e base do cabo) |
 | <img src="photos/head-extreme-mp.jpg" alt="Head Extreme MP" width="72" /> | **Head** | Extreme MP | 2024 (Auxetic 2.0) | Amarelo neon e pistache (verde-claro) com detalhes em preto |

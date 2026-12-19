@@ -156,6 +156,18 @@
     "photo": "photos/babolat-pure-strike-metallic-grey.jpg"
   },
   {
+    "slug": "dunlop-biomimetic-500-2011-preta-amarela",
+    "brand": "Dunlop",
+    "model": "Biomimetic 500",
+    "edition": "Biomimetic (2011 / HM6 Carbon & Aeroskin)",
+    "color": "Preta com detalhes em amarelo-limão e grafismo colmeia cinza no topo do aro",
+    "year": "2011",
+    "size": "~25 cm (10\")",
+    "notes": "Escritas \"BIOMIMETIC 500\", \"AEROSKIN\" e \"HM6 CARBON\", cordas brancas com logo preto da Dunlop, cabo preto sem o grip original. Comprada usada na OLX em 19/12/2026.",
+    "added_at": "2026-12-19T13:06:16-03:00",
+    "photo": "photos/dunlop-biomimetic-500.jpg"
+  },
+  {
     "slug": "dunlop-fx500-azul-preto-grip-branco",
     "brand": "Dunlop",
     "model": "FX 500",

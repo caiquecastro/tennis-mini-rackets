@@ -1,20 +1,20 @@
 # 🎾 Coleção de Mini Raquetes de Tênis
 
-Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini raquetes** de **8 marcas/linhas**.
+Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini raquetes** de **8 marcas/linhas**.
 
 ## Resumo por marca
 
 | Marca | Quantidade |
 | :--- | :---: |
-| **Babolat** | 13 |
+| **Babolat** | 14 |
 | **Head** | 6 |
+| **Dunlop** | 5 |
 | **US Open** | 3 |
 | **Wilson** | 3 |
-| **Dunlop** | 2 |
 | **Tecnifibre** | 2 |
 | **Prince** | 1 |
 | **Solinco** | 1 |
-| **Total** | **31** |
+| **Total** | **35** |
 
 ## 🎯 Lista de desejos prioritária
 
@@ -24,7 +24,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | **Head** | Boom MP 2024 Alternate | `289134` | Esgotada ("Back soon") na Extreme Tennis por €25,00 (de €29,90) em 03/12/2026. Monitorar volta ao estoque na Extreme Tennis e buscar em outras lojas/marketplaces pelo código Head 289134. ([Link 1](https://www.extreme-tennis.eu/mini-rackets/18910-mini-racket-head-boom-mp-2024-alternate.html)) |
 | **Solinco** | Whiteout V1 (9") | — | Buscar apenas em marketplaces de usados/colecionadores (eBay, Mercado Livre, Mercari EUA/Japão, Vinted, Poshmark, OLX, Enjoei, Facebook Marketplace) com foto real da peça. Descartar a V2 (que traz "WHITEOUT \| V2" no coração e "ARCH-2 CONSTRUCTION" no aro — a loja oficial da Solinco usa título "V1" mas vende a V2 sob o SKU 8613049467015). |
 
-## 🗂️ Coleção completa (31 mini raquetes)
+## 🗂️ Coleção completa (35 mini raquetes)
 
 | Foto | Marca | Modelo | Edição / Ano | Visual principal |
 | :---: | :--- | :--- | :--- | :--- |
@@ -41,8 +41,12 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | <img src="photos/babolat-pure-strike-branca-preta-laranja.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 2ª geração (2017 / Project One7) | Branca com faixas assimétricas preta (esquerda) e vermelho-laranja (direita) e traços vermelhos no aro e coração |
 | <img src="photos/babolat-pure-strike-branca.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 3ª geração (2020) | Branca com base do cabo em vermelho-alaranjado e faixas cinza-claro e cinza-escuro no aro |
 | <img src="photos/babolat-pure-strike-metallic-grey.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | Carbon Grey (4ª geração / 2025) | Prata/cinza metálico com faixas vermelho-alaranjado neon e detalhes em preto |
+| _Aguardando foto_ | **Babolat** | Pure Aero La Decima | French Open 2018 | Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168923621657 |
 | <img src="photos/dunlop-biomimetic-500.jpg" alt="Dunlop Biomimetic 500" width="72" /> | **Dunlop** | Biomimetic 500 | Biomimetic (2011 / HM6 Carbon & Aeroskin) | Preta com detalhes em amarelo-limão e grafismo colmeia cinza no topo do aro |
 | <img src="photos/dunlop-fx500.jpg" alt="Dunlop FX 500" width="72" /> | **Dunlop** | FX 500 | Sonic Core / Power Boost+Groove | Azul-marinho, azul-claro e preto |
+| _Aguardando foto_ | **Dunlop** | CX 200 | 2025 (ano do anúncio) | Vermelha com topo preto, cordas pretas e grip branco |
+| _Aguardando foto_ | **Dunlop** | CX 200 | 2027 (ano do anúncio) | Aro vermelho, cordas brancas e grip branco |
+| _Aguardando foto_ | **Dunlop** | FX 500 | 2025 (ano do anúncio) | Azul vivo com faixa preta lateral, cordas pretas e grip preto |
 | <img src="photos/head-boom-mp.jpg" alt="Head Boom MP" width="72" /> | **Head** | Boom MP | 2026 (Auxetic 2.0 / Hy-Bor) | Azul-celeste fosco com detalhes em preto (topo direito do aro e base do cabo) |
 | <img src="photos/head-extreme-mp.jpg" alt="Head Extreme MP" width="72" /> | **Head** | Extreme MP | 2024 (Auxetic 2.0) | Amarelo neon e pistache (verde-claro) com detalhes em preto |
 | <img src="photos/head-extreme-mp-verde-preto.jpg" alt="Head Extreme MP" width="72" /> | **Head** | Extreme MP | 2026 | Verde-limão brilhante com detalhes em preto (topo direito do aro e base do cabo) |
@@ -60,11 +64,10 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (80)
+## 🔎 Últimas ofertas inéditas encontradas (77)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
-| [Babolat Pure Aero La Decima (French Open 2018) Mini (nova, 25 cm, 2 disponíveis, JY Sports Austrália)](https://www.ebay.com/itm/168923621657) | AU$ 79,00 (~R$ 289,66) | eBay | Ásia | 2026-12-20 |
 | [Babolat Pure Aero Roland Garros (2019) Mini (Ref. 741010 / SKU 171378, amarela/marrom-saibro, nova com etiqueta, última unidade, JY Sports Austrália)](https://www.ebay.com/itm/168692160582) | AU$ 59,00 (~R$ 216,33) | eBay | Ásia | 2026-12-20 |
 | [Head Speed MP 2024 Auxetic 2.0 Mini com capa (Ref. 289124, branca/preta, grip preto, 25 cm, última unidade)](https://www.ebay.com/itm/136569518486) | AU$ 36,99 (~R$ 135,63 + AU$ 19,99 frete) | eBay | Ásia | 2026-12-19 |
 | [Pack 3 Mini Raquetas Dunlop (SX 300 preta/amarela + CX 200 Srixon preta/vermelha + FX 500 grip branco, republicado com desconto)](https://www.vinted.fr/items/11258934332-3-mini-raquetas-dunlop) | €27,00 (caiu de €32,00) | Vinted | Europa | 2026-12-19 |
@@ -110,7 +113,6 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | [Head Gravity MP 2025 Auxetic Mini (Ref. 289145, ~10")](https://www.ebay.com/itm/227353414109) | US$ 37,95 (~R$ 215,13) | eBay | EUA | 2026-12-04 |
 | [Prince Wimbledon Limited Edition Verde Mini (usada, UK)](https://www.ebay.com/itm/257812440860) | £18,59 (~R$ 136,70) | eBay | Europa | 2026-12-04 |
 | [Dunlop FX 500 2025 Mini (Ref. 10336477, azul vibrante/grip preto, 25,5 cm)](https://www.ebay.com/itm/167337083306) | US$ 39,51 (~R$ 223,97) | eBay | Ásia | 2026-12-04 |
-| [Dunlop 2025 FX500 / CX200 Mini (seleção de modelo, 25,5 cm)](https://www.ebay.com/itm/168406494323) | US$ 38,61 (~R$ 218,87) | eBay | Ásia | 2026-12-04 |
 | [Babolat Pure Strike Gen 4 (2024) Branca/Vermelha Mini (Ref. 741020-100)](https://item.rakuten.co.jp/amuse37/100019999/) | ¥5.800 (~R$ 214) | Rakuten Japão | Ásia | 2026-12-04 |
 | [Prince O3 White Mini (10", usada)](https://www.ebay.com/itm/206606981057) | £14,99 (~R$ 109,04) | eBay | Europa | 2026-12-03 |
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 2025)](https://www.vinted.fr/items/11048034192-mini-raquetas-dunlop-tenis) | €50,00 | Vinted | Europa | 2026-12-03 |
@@ -138,7 +140,6 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | [Head Graphene Touch Speed MP](https://www.ebay.com/itm/168076199928) | R$ 229,08 | eBay | Marketplace global | 2026-11-29 |
 | [Dunlop McEnroe X-10 Vintage](https://www.ebay.com/itm/267816034862) | R$ 101,13 | eBay | Marketplace global | 2026-11-29 |
 | [Head Boom MP Alternate 2026](https://allthingstennis.co.uk/products/head-mini-boom-mp-alternate-model-2026) | £24,99 | All Things Tennis | Reino Unido | 2026-11-29 |
-| [Dunlop CX 200 (2027)](https://www.ebay.com/itm/168826278213) | R$ 199,30 | eBay | Marketplace global | 2026-11-29 |
 | [Wilson Clash 100 (preta e vermelha)](https://www.ebay.com/itm/820179257913) | R$ 222,00 | eBay | Marketplace global | 2026-11-29 |
 | [Wilson US Open Clash 2026](https://www.ebay.com/itm/168694960821) | R$ 376,95 | eBay | Marketplace global | 2026-11-29 |
 | [Head Boom MP 2024](https://www.ebay.com/itm/800957363456) | R$ 183,09 | eBay | Marketplace global | 2026-11-29 |

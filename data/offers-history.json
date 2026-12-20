@@ -6,7 +6,7 @@
     "store": "eBay",
     "region": "Ásia",
     "price": "AU$ 79,00 (~R$ 289,66)",
-    "status": "reported",
+    "status": "purchased",
     "first_seen_at": "2026-12-20T12:15:00-03:00",
     "last_seen_at": "2026-12-20T12:15:00-03:00"
   },
@@ -512,7 +512,7 @@
     "store": "eBay",
     "region": "Ásia",
     "price": "US$ 38,61 (~R$ 218,87)",
-    "status": "reported",
+    "status": "purchased",
     "first_seen_at": "2026-12-04T12:12:00-03:00",
     "last_seen_at": "2026-12-04T12:12:00-03:00"
   },
@@ -853,7 +853,7 @@
     "store": "eBay",
     "region": "Marketplace global",
     "price": "R$ 199,30",
-    "status": "reported",
+    "status": "purchased",
     "first_seen_at": "2026-11-29T10:10:00-03:00",
     "last_seen_at": "2026-11-29T10:10:00-03:00"
   },

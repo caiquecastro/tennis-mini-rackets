@@ -156,6 +156,18 @@
     "photo": "photos/babolat-pure-strike-metallic-grey.jpg"
   },
   {
+    "slug": "babolat-pure-aero-la-decima",
+    "brand": "Babolat",
+    "model": "Pure Aero La Decima",
+    "edition": "French Open 2018",
+    "color": "",
+    "year": "2018",
+    "size": "25 cm",
+    "notes": "Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168923621657",
+    "added_at": "2026-12-20T17:40:38-03:00",
+    "photo": ""
+  },
+  {
     "slug": "dunlop-biomimetic-500-2011-preta-amarela",
     "brand": "Dunlop",
     "model": "Biomimetic 500",
@@ -178,6 +190,42 @@
     "notes": "Cordas pretas com logo branco da Dunlop, grip branco no plástico original.",
     "added_at": "2026-11-28T19:10:40-03:00",
     "photo": "photos/dunlop-fx500.jpg"
+  },
+  {
+    "slug": "dunlop-cx200-2025",
+    "brand": "Dunlop",
+    "model": "CX 200",
+    "edition": "2025 (ano do anúncio)",
+    "color": "Vermelha com topo preto, cordas pretas e grip branco",
+    "year": "2025",
+    "size": "25,5 cm",
+    "notes": "Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168406494323",
+    "added_at": "2026-12-20T17:40:38-03:00",
+    "photo": ""
+  },
+  {
+    "slug": "dunlop-cx200-2027",
+    "brand": "Dunlop",
+    "model": "CX 200",
+    "edition": "2027 (ano do anúncio)",
+    "color": "Aro vermelho, cordas brancas e grip branco",
+    "year": "2027",
+    "size": "25,5 cm",
+    "notes": "Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168826278213",
+    "added_at": "2026-12-20T17:40:38-03:00",
+    "photo": ""
+  },
+  {
+    "slug": "dunlop-fx500-2025",
+    "brand": "Dunlop",
+    "model": "FX 500",
+    "edition": "2025 (ano do anúncio)",
+    "color": "Azul vivo com faixa preta lateral, cordas pretas e grip preto",
+    "year": "2025",
+    "size": "25,5 cm",
+    "notes": "Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168406494323",
+    "added_at": "2026-12-20T17:40:38-03:00",
+    "photo": ""
   },
   {
     "slug": "head-boom-mp-2026-azul-preto",

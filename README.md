@@ -60,10 +60,12 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (78)
+## 🔎 Últimas ofertas inéditas encontradas (80)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Babolat Pure Aero La Decima (French Open 2018) Mini (nova, 25 cm, 2 disponíveis, JY Sports Austrália)](https://www.ebay.com/itm/168923621657) | AU$ 79,00 (~R$ 289,66) | eBay | Ásia | 2026-12-20 |
+| [Babolat Pure Aero Roland Garros (2019) Mini (Ref. 741010 / SKU 171378, amarela/marrom-saibro, nova com etiqueta, última unidade, JY Sports Austrália)](https://www.ebay.com/itm/168692160582) | AU$ 59,00 (~R$ 216,33) | eBay | Ásia | 2026-12-20 |
 | [Head Speed MP 2024 Auxetic 2.0 Mini com capa (Ref. 289124, branca/preta, grip preto, 25 cm, última unidade)](https://www.ebay.com/itm/136569518486) | AU$ 36,99 (~R$ 135,63 + AU$ 19,99 frete) | eBay | Ásia | 2026-12-19 |
 | [Pack 3 Mini Raquetas Dunlop (SX 300 preta/amarela + CX 200 Srixon preta/vermelha + FX 500 grip branco, republicado com desconto)](https://www.vinted.fr/items/11258934332-3-mini-raquetas-dunlop) | €27,00 (caiu de €32,00) | Vinted | Europa | 2026-12-19 |
 | [Pack 3 Mini Raquetas Dunlop (SX 300 preta/amarela + CX 200 Srixon preta/vermelha + FX 500 grip branco; 2 do lote original vendidas)](https://www.vinted.fr/items/11203693342-3-mini-raquetas-dunlop) | €32,00 (lote reduzido de 5 por €48,00) | Vinted | Europa | 2026-12-18 |
@@ -81,7 +83,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 | [Wilson Roger Federer 2018 Mini Racket Collection (4x Pro Staff RF97, 1.500 peças)](https://www.vinted.fr/items/9763291281-wilson-mini-racket-rf97-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
 | [Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, UK)](https://www.ebay.com/itm/267839493489) | £75,00 (~R$ 555,68) | eBay | Europa | 2026-12-10 |
 | [Lot of 2 Babolat Pure Drive Wimbledon Clássica (preta/branca/verde, grip branco no plástico, 25,5 cm)](https://www.ebay.com/itm/128210767361) | US$ 64,99 (~R$ 371,53) | eBay | EUA | 2026-12-09 |
-| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (mesmo vendedor da Netten; acompanhar após reembolso) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
+| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 681,16, mesmo vendedor da Netten; acompanhar após reembolso) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
 | [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, 25,5 cm, venda avulsa possível)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥8.000 (~R$ 300) | Yahoo! Flea Market | Ásia | 2026-12-08 |
 | [Dunlop SX 300 Tour Mini (preta/amarela, grip preto no plástico, nova com etiqueta)](https://www.vinted.fr/items/10350930316-mini-raqueta-dunlop) | €11,00 | Vinted | Europa | 2026-12-08 |
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 grip branco)](https://www.vinted.fr/items/11128645247-mini-raquetas-dunlop) | €48,00 | Vinted | Europa | 2026-12-08 |
@@ -145,4 +147,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **31 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 19/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 20/12/2026.

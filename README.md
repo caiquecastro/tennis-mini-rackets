@@ -86,7 +86,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | [Wilson Roger Federer 2018 Mini Racket Collection (4x Pro Staff RF97, 1.500 peças)](https://www.vinted.fr/items/9763291281-wilson-mini-racket-rf97-federer) | €699,90 | Vinted | Europa | 2026-12-10 |
 | [Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, UK)](https://www.ebay.com/itm/267839493489) | £75,00 (~R$ 555,68) | eBay | Europa | 2026-12-10 |
 | [Lot of 2 Babolat Pure Drive Wimbledon Clássica (preta/branca/verde, grip branco no plástico, 25,5 cm)](https://www.ebay.com/itm/128210767361) | US$ 64,99 (~R$ 371,53) | eBay | EUA | 2026-12-09 |
-| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 681,16, mesmo vendedor da Netten; acompanhar após reembolso) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
+| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 678,12, mesmo vendedor da Netten; acompanhar após reembolso) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
 | [Kit 2 Mini Raquetes Head com capas (Radical 2021 + Boom MP 2022/2024, 25,5 cm, venda avulsa possível)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥8.000 (~R$ 300) | Yahoo! Flea Market | Ásia | 2026-12-08 |
 | [Dunlop SX 300 Tour Mini (preta/amarela, grip preto no plástico, nova com etiqueta)](https://www.vinted.fr/items/10350930316-mini-raqueta-dunlop) | €11,00 | Vinted | Europa | 2026-12-08 |
 | [Pack 5 Mini Raquetas Dunlop (FX 500 grip preto + CX 200 2024 + SX 300 + CX 200 preta/vermelha + FX 500 grip branco)](https://www.vinted.fr/items/11128645247-mini-raquetas-dunlop) | €48,00 | Vinted | Europa | 2026-12-08 |
@@ -141,11 +141,11 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | [Dunlop McEnroe X-10 Vintage](https://www.ebay.com/itm/267816034862) | R$ 101,13 | eBay | Marketplace global | 2026-11-29 |
 | [Head Boom MP Alternate 2026](https://allthingstennis.co.uk/products/head-mini-boom-mp-alternate-model-2026) | £24,99 | All Things Tennis | Reino Unido | 2026-11-29 |
 | [Wilson Clash 100 (preta e vermelha)](https://www.ebay.com/itm/820179257913) | R$ 222,00 | eBay | Marketplace global | 2026-11-29 |
-| [Wilson US Open Clash 2026](https://www.ebay.com/itm/168694960821) | R$ 376,95 | eBay | Marketplace global | 2026-11-29 |
+| [Wilson US Open Clash 2026](https://www.ebay.com/itm/168694960821) | US$ 67,92 (~R$ 383,85, -15% de US$ 79,90) | eBay | Marketplace global | 2026-11-29 |
 | [Head Boom MP 2024](https://www.ebay.com/itm/800957363456) | R$ 183,09 | eBay | Marketplace global | 2026-11-29 |
 | [Prince Wimbledon Limited Edition](https://www.ebay.com/itm/366417713117) | R$ 221,94 | eBay | Marketplace global | 2026-11-29 |
 | [Wilson US Open (azul/amarela com W vermelho)](https://www.ebay.com/itm/880106185311) | R$ 94,90 | eBay | Marketplace global | 2026-11-29 |
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 20/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 22/12/2026.

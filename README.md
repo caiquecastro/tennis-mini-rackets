@@ -64,10 +64,11 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (82)
+## 🔎 Últimas ofertas inéditas encontradas (83)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Wilson Britto Clash 100L Mini (WR8411201001, multicolorida, cerca de 25 cm, nova com etiqueta, grip branco levemente descolorido)](https://www.vinted.fr/items/10984286647-mini-raqueta-wilson-clash-100-romero-britto-edicion-especial) | €74,95 (€79,40 com taxa Vinted) | Vinted | Europa | 2026-12-29 |
 | [Dunlop FX 500 (Power On / 2023) Mini — cartela oficial ATP \| Dunlop + chaveiro EA7 ATP Finals Torino 2026 (lacrada, grip preto)](https://www.vinted.fr/items/11341066576-atp-finals-torino-2026-mini-racchetta-dunlop-portachiavi-ea7-armani) | €30,00 (€32,20 com taxa Vinted) | Vinted | Europa | 2026-12-28 |
 | [Yonex Pro RD70 Long Mini (9″, vinho e preta, com capa Yonex, usada)](https://www.ebay.com/itm/227669132815) | US$ 25,00 ou melhor oferta (envio ao Brasil a confirmar) | eBay | EUA | 2026-12-28 |
 | [Head Graphene Speed MP Mini (25 cm, preta, branca e laranja, com capa, grip desgastado)](https://www.ebay.co.uk/itm/178461546367) | £35,00 ou melhor oferta (sem envio ao Brasil) | eBay | Sérvia | 2026-12-28 |
@@ -153,4 +154,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 28/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 29/12/2026.

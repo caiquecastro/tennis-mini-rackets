@@ -1,16 +1,5 @@
 [
   {
-    "url": "https://jp.mercari.com/item/m47029406765",
-    "title": "Head Radical 2021 (Graphene 360+) Mini com capa original (25,5 cm, nova no plástico, venda avulsa via Buyee)",
-    "brand": "Head",
-    "store": "Mercari Japão",
-    "region": "Ásia",
-    "price": "¥4.499 (~R$ 166,47)",
-    "status": "reported",
-    "first_seen_at": "2026-12-29T12:15:00-03:00",
-    "last_seen_at": "2026-12-29T12:15:00-03:00"
-  },
-  {
     "url": "https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html",
     "title": "Head Boom MP 2024 Alternate Mini com capa (Ref. 289134, lista de desejos)",
     "brand": "Head",
@@ -19,7 +8,7 @@
     "price": "€25,95",
     "status": "reported",
     "first_seen_at": "2026-12-11T16:30:00-03:00",
-    "last_seen_at": "2026-12-29T12:15:00-03:00"
+    "last_seen_at": "2026-12-30T12:18:00-03:00"
   },
   {
     "url": "https://www.ebay.com/itm/116758967097",
@@ -27,9 +16,64 @@
     "brand": "Wilson",
     "store": "eBay (Nettcourt / mesmo vendedor da Netten)",
     "region": "Ásia",
-    "price": "US$ 119,99 (~R$ 681,80, 2 disponíveis; mesmo vendedor da Netten)",
+    "price": "US$ 119,99 (~R$ 681,66, 2 disponíveis; mesmo vendedor da Netten)",
     "status": "reported",
     "first_seen_at": "2026-12-08T14:00:00-03:00",
+    "last_seen_at": "2026-12-30T12:18:00-03:00"
+  },
+  {
+    "url": "https://www.vinted.fr/items/11369833224-mini-raquette-roland-garros",
+    "title": "Head Boom MP 2024 Alternate Mini com capa HEAD original (Ref. 289134, lista de desejos; anunciada como \"Mini raquette Roland Garros\", grip branco no plástico)",
+    "brand": "Head",
+    "store": "Vinted",
+    "region": "Europa",
+    "price": "€20,00 (€21,70 com taxa Vinted)",
+    "status": "reported",
+    "first_seen_at": "2026-12-30T12:18:00-03:00",
+    "last_seen_at": "2026-12-30T12:18:00-03:00"
+  },
+  {
+    "url": "https://www.ebay.com/itm/960352615783",
+    "title": "Head Boom MP (2022/2024 Auxetic) Mini (preta/turquesa, ~25 cm, UK)",
+    "brand": "Head",
+    "store": "eBay",
+    "region": "Europa",
+    "price": "£15,00 (~R$ 108,48 ou Oferta direta, + £17,85 frete)",
+    "status": "reported",
+    "first_seen_at": "2026-12-30T12:18:00-03:00",
+    "last_seen_at": "2026-12-30T12:18:00-03:00"
+  },
+  {
+    "url": "https://www.ebay.com/itm/900207190021",
+    "title": "Wilson Clash v1 Mini Racket (preta/cinza/vermelha, nova na caixa, >10 disponíveis, UK)",
+    "brand": "Wilson",
+    "store": "eBay",
+    "region": "Europa",
+    "price": "£25,00 (~R$ 180,80 + £15,75 frete)",
+    "status": "reported",
+    "first_seen_at": "2026-12-30T12:18:00-03:00",
+    "last_seen_at": "2026-12-30T12:18:00-03:00"
+  },
+  {
+    "url": "https://www.vinted.fr/items/11358961028-mini-raquette-dunlop-tennis-neuve-ideale-collection-ou-shooting-photo-bebe-tennis",
+    "title": "Dunlop SX 300 Mini (amarela neon/preta, grip branco no plástico, nova)",
+    "brand": "Dunlop",
+    "store": "Vinted",
+    "region": "Europa",
+    "price": "€25,00 (€26,95 com taxa Vinted)",
+    "status": "reported",
+    "first_seen_at": "2026-12-30T12:18:00-03:00",
+    "last_seen_at": "2026-12-30T12:18:00-03:00"
+  },
+  {
+    "url": "https://jp.mercari.com/item/m47029406765",
+    "title": "Head Radical 2021 (Graphene 360+) Mini com capa original (25,5 cm, nova no plástico, venda avulsa via Buyee)",
+    "brand": "Head",
+    "store": "Mercari Japão",
+    "region": "Ásia",
+    "price": "¥4.499 (~R$ 166,47)",
+    "status": "reported",
+    "first_seen_at": "2026-12-29T12:15:00-03:00",
     "last_seen_at": "2026-12-29T12:15:00-03:00"
   },
   {

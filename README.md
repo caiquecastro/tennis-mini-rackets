@@ -64,13 +64,17 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (84)
+## 🔎 Últimas ofertas inéditas encontradas (88)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
-| [Head Radical 2021 (Graphene 360+) Mini com capa original (25,5 cm, nova no plástico, venda avulsa via Buyee)](https://jp.mercari.com/item/m47029406765) | ¥4.499 (~R$ 166,47) | Mercari Japão | Ásia | 2026-12-29 |
 | [Head Boom MP 2024 Alternate Mini com capa (Ref. 289134, lista de desejos)](https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html) | €25,95 | Racket-Sports.de | Europa | 2026-12-11 |
-| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 681,80, 2 disponíveis; mesmo vendedor da Netten) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
+| [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 681,66, 2 disponíveis; mesmo vendedor da Netten) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
+| [Head Boom MP 2024 Alternate Mini com capa HEAD original (Ref. 289134, lista de desejos; anunciada como "Mini raquette Roland Garros", grip branco no plástico)](https://www.vinted.fr/items/11369833224-mini-raquette-roland-garros) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
+| [Head Boom MP (2022/2024 Auxetic) Mini (preta/turquesa, ~25 cm, UK)](https://www.ebay.com/itm/960352615783) | £15,00 (~R$ 108,48 ou Oferta direta, + £17,85 frete) | eBay | Europa | 2026-12-30 |
+| [Wilson Clash v1 Mini Racket (preta/cinza/vermelha, nova na caixa, >10 disponíveis, UK)](https://www.ebay.com/itm/900207190021) | £25,00 (~R$ 180,80 + £15,75 frete) | eBay | Europa | 2026-12-30 |
+| [Dunlop SX 300 Mini (amarela neon/preta, grip branco no plástico, nova)](https://www.vinted.fr/items/11358961028-mini-raquette-dunlop-tennis-neuve-ideale-collection-ou-shooting-photo-bebe-tennis) | €25,00 (€26,95 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
+| [Head Radical 2021 (Graphene 360+) Mini com capa original (25,5 cm, nova no plástico, venda avulsa via Buyee)](https://jp.mercari.com/item/m47029406765) | ¥4.499 (~R$ 166,47) | Mercari Japão | Ásia | 2026-12-29 |
 | [Head Radical 2021 (Graphene 360+) Mini com capa original (25,5 cm, avulsa — Boom vendida do kit anterior)](https://paypayfleamarket.yahoo.co.jp/item/z626332342) | ¥4.500 (~R$ 166,47 — era kit de 2 por ¥8.000) | Yahoo! Flea Market | Ásia | 2026-12-08 |
 | [Wilson Britto Clash 100L Mini (WR8411201001, multicolorida, cerca de 25 cm, nova com etiqueta, grip branco levemente descolorido)](https://www.vinted.fr/items/10984286647-mini-raqueta-wilson-clash-100-romero-britto-edicion-especial) | €74,95 (€79,40 com taxa Vinted) | Vinted | Europa | 2026-12-29 |
 | [Dunlop FX 500 (Power On / 2023) Mini — cartela oficial ATP \| Dunlop + chaveiro EA7 ATP Finals Torino 2026 (lacrada, grip preto)](https://www.vinted.fr/items/11341066576-atp-finals-torino-2026-mini-racchetta-dunlop-portachiavi-ea7-armani) | €30,00 (€32,20 com taxa Vinted) | Vinted | Europa | 2026-12-28 |
@@ -155,4 +159,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 29/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 30/12/2026.

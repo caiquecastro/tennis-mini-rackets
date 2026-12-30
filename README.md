@@ -68,9 +68,9 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Head Boom MP 2024 Alternate Mini com capa HEAD original (Ref. 289134, lista de desejos; anunciada como "Mini raquette Roland Garros", grip branco no plástico)](https://www.vinted.fr/items/11369833224-mini-raquette-roland-garros) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
 | [Head Boom MP 2024 Alternate Mini com capa (Ref. 289134, lista de desejos)](https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html) | €25,95 | Racket-Sports.de | Europa | 2026-12-11 |
 | [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 681,66, 2 disponíveis; mesmo vendedor da Netten) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
-| [Head Boom MP 2024 Alternate Mini com capa HEAD original (Ref. 289134, lista de desejos; anunciada como "Mini raquette Roland Garros", grip branco no plástico)](https://www.vinted.fr/items/11369833224-mini-raquette-roland-garros) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
 | [Head Boom MP (2022/2024 Auxetic) Mini (preta/turquesa, ~25 cm, UK)](https://www.ebay.com/itm/960352615783) | £15,00 (~R$ 108,48 ou Oferta direta, + £17,85 frete) | eBay | Europa | 2026-12-30 |
 | [Wilson Clash v1 Mini Racket (preta/cinza/vermelha, nova na caixa, >10 disponíveis, UK)](https://www.ebay.com/itm/900207190021) | £25,00 (~R$ 180,80 + £15,75 frete) | eBay | Europa | 2026-12-30 |
 | [Dunlop SX 300 Mini (amarela neon/preta, grip branco no plástico, nova)](https://www.vinted.fr/items/11358961028-mini-raquette-dunlop-tennis-neuve-ideale-collection-ou-shooting-photo-bebe-tennis) | €25,00 (€26,95 com taxa Vinted) | Vinted | Europa | 2026-12-30 |

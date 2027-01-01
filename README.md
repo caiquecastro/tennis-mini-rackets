@@ -1,6 +1,6 @@
 # 🎾 Coleção de Mini Raquetes de Tênis
 
-Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini raquetes** de **8 marcas/linhas**.
+Catálogo vivo e memória sincronizada da coleção — atualmente com **36 mini raquetes** de **9 marcas/linhas**.
 
 ## Resumo por marca
 
@@ -14,7 +14,8 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | **Tecnifibre** | 2 |
 | **Prince** | 1 |
 | **Solinco** | 1 |
-| **Total** | **35** |
+| **Wimbledon** | 1 |
+| **Total** | **36** |
 
 ## 🎯 Lista de desejos prioritária
 
@@ -24,13 +25,14 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | **Head** | Boom MP 2024 Alternate | `289134` | Esgotada ("Back soon") na Extreme Tennis por €25,00 (de €29,90) em 03/12/2026. Monitorar volta ao estoque na Extreme Tennis e buscar em outras lojas/marketplaces pelo código Head 289134. ([Link 1](https://www.extreme-tennis.eu/mini-rackets/18910-mini-racket-head-boom-mp-2024-alternate.html)) |
 | **Solinco** | Whiteout V1 (9") | — | Buscar apenas em marketplaces de usados/colecionadores (eBay, Mercado Livre, Mercari EUA/Japão, Vinted, Poshmark, OLX, Enjoei, Facebook Marketplace) com foto real da peça. Descartar a V2 (que traz "WHITEOUT \| V2" no coração e "ARCH-2 CONSTRUCTION" no aro — a loja oficial da Solinco usa título "V1" mas vende a V2 sob o SKU 8613049467015). |
 
-## 🗂️ Coleção completa (35 mini raquetes)
+## 🗂️ Coleção completa (36 mini raquetes)
 
 | Foto | Marca | Modelo | Edição / Ano | Visual principal |
 | :---: | :--- | :--- | :--- | :--- |
 | <img src="photos/babolat-pure-aero-2019.jpg" alt="Babolat Pure Aero" width="72" /> | **Babolat** | Pure Aero | Gen 7 (2019) | Amarela neon predominante com faixas e detalhes em preto |
 | <img src="photos/babolat-pure-aero-preta-amarela-branca.jpg" alt="Babolat Pure Aero" width="72" /> | **Babolat** | Pure Aero | Gen 8 (2023) | Preta com grafismos geométricos em amarelo neon e branco (faixa branca à esquerda e amarela à direita) |
 | <img src="photos/babolat-pure-aero.jpg" alt="Babolat Pure Aero" width="72" /> | **Babolat** | Pure Aero | Gen 9 (2026) | Cinza-grafite fosco com amarelo neon, preto e logo Babolat branco/prata |
+| _Aguardando foto_ | **Babolat** | Pure Aero La Decima | French Open 2018 | Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168923621657 |
 | <img src="photos/babolat-pure-aero-rafa.jpg" alt="Babolat Pure Aero Rafa" width="72" /> | **Babolat** | Pure Aero Rafa | Rafa (1ª geração / 2021) | Laranja neon no topo do aro, amarelo neon na base e detalhes em rosa/magenta e preto |
 | <img src="photos/babolat-pure-aero-rafa-2023.jpg" alt="Babolat Pure Aero Rafa" width="72" /> | **Babolat** | Pure Aero Rafa | Rafa (2ª geração / 2023) | Amarelo neon no topo, rosa/magenta na base e detalhes em azul-claro e preto |
 | <img src="photos/babolat-pure-drive-2018.jpg" alt="Babolat Pure Drive" width="72" /> | **Babolat** | Pure Drive | 9ª geração (2018) | Azul royal predominante com faixa preta à esquerda, faixa branca à direita e escrita "DRIVE" branca no coração |
@@ -41,11 +43,10 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | <img src="photos/babolat-pure-strike-branca-preta-laranja.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 2ª geração (2017 / Project One7) | Branca com faixas assimétricas preta (esquerda) e vermelho-laranja (direita) e traços vermelhos no aro e coração |
 | <img src="photos/babolat-pure-strike-branca.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | 3ª geração (2020) | Branca com base do cabo em vermelho-alaranjado e faixas cinza-claro e cinza-escuro no aro |
 | <img src="photos/babolat-pure-strike-metallic-grey.jpg" alt="Babolat Pure Strike" width="72" /> | **Babolat** | Pure Strike | Carbon Grey (4ª geração / 2025) | Prata/cinza metálico com faixas vermelho-alaranjado neon e detalhes em preto |
-| _Aguardando foto_ | **Babolat** | Pure Aero La Decima | French Open 2018 | Compra no eBay em 20/12/2026. https://www.ebay.com/itm/168923621657 |
 | <img src="photos/dunlop-biomimetic-500.jpg" alt="Dunlop Biomimetic 500" width="72" /> | **Dunlop** | Biomimetic 500 | Biomimetic (2011 / HM6 Carbon & Aeroskin) | Preta com detalhes em amarelo-limão e grafismo colmeia cinza no topo do aro |
-| <img src="photos/dunlop-fx500.jpg" alt="Dunlop FX 500" width="72" /> | **Dunlop** | FX 500 | Sonic Core / Power Boost+Groove | Azul-marinho, azul-claro e preto |
 | _Aguardando foto_ | **Dunlop** | CX 200 | 2025 (ano do anúncio) | Vermelha com topo preto, cordas pretas e grip branco |
 | _Aguardando foto_ | **Dunlop** | CX 200 | 2027 (ano do anúncio) | Aro vermelho, cordas brancas e grip branco |
+| <img src="photos/dunlop-fx500.jpg" alt="Dunlop FX 500" width="72" /> | **Dunlop** | FX 500 | Sonic Core / Power Boost+Groove | Azul-marinho, azul-claro e preto |
 | _Aguardando foto_ | **Dunlop** | FX 500 | 2025 (ano do anúncio) | Azul vivo com faixa preta lateral, cordas pretas e grip preto |
 | <img src="photos/head-boom-mp.jpg" alt="Head Boom MP" width="72" /> | **Head** | Boom MP | 2026 (Auxetic 2.0 / Hy-Bor) | Azul-celeste fosco com detalhes em preto (topo direito do aro e base do cabo) |
 | <img src="photos/head-extreme-mp.jpg" alt="Head Extreme MP" width="72" /> | **Head** | Extreme MP | 2024 (Auxetic 2.0) | Amarelo neon e pistache (verde-claro) com detalhes em preto |
@@ -63,15 +64,15 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | <img src="photos/wilson-clash-roland-garros.jpg" alt="Wilson Clash Roland Garros" width="72" /> | **Wilson** | Clash Roland Garros | Oficial Roland Garros (azul, cinza e saibro) | Azul-marinho metálico na base, cinza nas laterais (3h e 9h) e laranja-saibro no topo do aro |
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
+| <img src="photos/wimbledon-vintage-1960s-vip-souvenir.webp" alt="Wimbledon VIP Souvenir Vintage 1960s" width="72" /> | **Wimbledon** | VIP Souvenir Vintage 1960s | Souvenir Vintage (anos 1960 / madeira) | Madeira natural com pintura branca na base do aro, listras pretas, brasão "The Championships Wimbledon" (verde e roxo) no coração e grip escuro |
 
-## 🔎 Últimas ofertas inéditas encontradas (93)
+## 🔎 Últimas ofertas inéditas encontradas (92)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
 | [Head Boom MP 2024 Alternate Mini com capa HEAD original (Ref. 289134, lista de desejos; anunciada como "Mini raquette Roland Garros", grip branco no plástico)](https://www.vinted.fr/items/11369833224-mini-raquette-roland-garros) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
 | [Head Boom MP 2024 Alternate Mini com capa (Ref. 289134, lista de desejos)](https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html) | €25,95 | Racket-Sports.de | Europa | 2026-12-11 |
 | [Wilson Blade Roland-Garros RG25 Clay Mini (25,5 cm, WR8445901001-TU, Nettcourt HK)](https://www.ebay.com/itm/116758967097) | US$ 119,99 (~R$ 685,62, 2 disponíveis; mesmo vendedor da Netten) | eBay (Nettcourt / mesmo vendedor da Netten) | Ásia | 2026-12-08 |
-| [Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, ~32 cm, UK)](https://www.ebay.com/itm/900189591914) | £65,00 (~R$ 470,65, caiu de £71,00) | eBay | Europa | 2026-12-23 |
 | [Wilson Clash 100 (preta e vermelha)](https://www.ebay.com/itm/820179257913) | US$ 35,00 (~R$ 199,99 ou Oferta direta, caiu de R$ 222,00) | eBay | Marketplace global | 2026-11-29 |
 | [Tecnifibre T-Flash (ATP World Tour) Mini com capa oficial (preta/verde-limão, grip branco, 25 cm)](https://www.vinted.fr/items/9279569007-mini-raquette-de-tennis-decoration) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2027-01-01 |
 | [Dunlop Biomimetic 300 Mini (preta e vermelha, grip preto, nova com etiqueta) em dupla com a Biomimetic 500 já adquirida. Com capas e raqueteiras. Venda avulsa sob consulta](https://www.vinted.fr/items/9866639179-pack-miniraquetas-dunlop) | €15,00 pelo par (€16,45 com taxa Vinted) | Vinted | Europa | 2027-01-01 |

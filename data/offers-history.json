@@ -38,10 +38,10 @@
     "brand": "Wimbledon",
     "store": "eBay",
     "region": "Europa",
-    "price": "£65,00 (~R$ 470,65, caiu de £71,00)",
-    "status": "reported",
+    "price": "£65,00 (~R$ 470,65, comprada em 01/01/2027)",
+    "status": "purchased",
     "first_seen_at": "2026-12-23T12:18:00-03:00",
-    "last_seen_at": "2027-01-01T12:12:00-03:00"
+    "last_seen_at": "2027-01-01T16:07:00-03:00"
   },
   {
     "url": "https://www.ebay.com/itm/820179257913",

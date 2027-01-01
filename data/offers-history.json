@@ -8,7 +8,7 @@
     "price": "€20,00 (€21,70 com taxa Vinted)",
     "status": "reported",
     "first_seen_at": "2026-12-30T09:36:26-03:00",
-    "last_seen_at": "2026-12-30T12:18:00-03:00"
+    "last_seen_at": "2027-01-01T12:12:00-03:00"
   },
   {
     "url": "https://www.racket-sports.de/head-mini-racket-boom-mp-2024-alternate.html",
@@ -19,7 +19,7 @@
     "price": "€25,95",
     "status": "reported",
     "first_seen_at": "2026-12-11T16:30:00-03:00",
-    "last_seen_at": "2026-12-30T12:18:00-03:00"
+    "last_seen_at": "2027-01-01T12:12:00-03:00"
   },
   {
     "url": "https://www.ebay.com/itm/116758967097",
@@ -27,10 +27,43 @@
     "brand": "Wilson",
     "store": "eBay (Nettcourt / mesmo vendedor da Netten)",
     "region": "Ásia",
-    "price": "US$ 119,99 (~R$ 681,66, 2 disponíveis; mesmo vendedor da Netten)",
+    "price": "US$ 119,99 (~R$ 685,62, 2 disponíveis; mesmo vendedor da Netten)",
     "status": "reported",
     "first_seen_at": "2026-12-08T14:00:00-03:00",
-    "last_seen_at": "2026-12-30T12:18:00-03:00"
+    "last_seen_at": "2027-01-01T12:12:00-03:00"
+  },
+  {
+    "url": "https://www.ebay.com/itm/900189591914",
+    "title": "Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, ~32 cm, UK)",
+    "brand": "Wimbledon",
+    "store": "eBay",
+    "region": "Europa",
+    "price": "£65,00 (~R$ 470,65, caiu de £71,00)",
+    "status": "reported",
+    "first_seen_at": "2026-12-23T12:18:00-03:00",
+    "last_seen_at": "2027-01-01T12:12:00-03:00"
+  },
+  {
+    "url": "https://www.ebay.com/itm/820179257913",
+    "title": "Wilson Clash 100 (preta e vermelha)",
+    "brand": "Wilson",
+    "store": "eBay",
+    "region": "Marketplace global",
+    "price": "US$ 35,00 (~R$ 199,99 ou Oferta direta, caiu de R$ 222,00)",
+    "status": "reported",
+    "first_seen_at": "2026-11-29T10:10:00-03:00",
+    "last_seen_at": "2027-01-01T12:12:00-03:00"
+  },
+  {
+    "url": "https://www.vinted.fr/items/9279569007-mini-raquette-de-tennis-decoration",
+    "title": "Tecnifibre T-Flash (ATP World Tour) Mini com capa oficial (preta/verde-limão, grip branco, 25 cm)",
+    "brand": "Tecnifibre",
+    "store": "Vinted",
+    "region": "Europa",
+    "price": "€20,00 (€21,70 com taxa Vinted)",
+    "status": "reported",
+    "first_seen_at": "2027-01-01T12:12:00-03:00",
+    "last_seen_at": "2027-01-01T12:12:00-03:00"
   },
   {
     "url": "https://www.ebay.com/itm/960352615783",
@@ -138,17 +171,6 @@
     "store": "Vinted",
     "region": "Europa",
     "price": "€10,00",
-    "status": "reported",
-    "first_seen_at": "2026-12-23T12:18:00-03:00",
-    "last_seen_at": "2026-12-23T12:18:00-03:00"
-  },
-  {
-    "url": "https://www.ebay.com/itm/900189591914",
-    "title": "Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, ~32 cm, UK)",
-    "brand": "Wimbledon",
-    "store": "eBay",
-    "region": "Europa",
-    "price": "£71,00 (~R$ 513,81 ou Melhor Oferta)",
     "status": "reported",
     "first_seen_at": "2026-12-23T12:18:00-03:00",
     "last_seen_at": "2026-12-23T12:18:00-03:00"
@@ -986,17 +1008,6 @@
     "region": "Marketplace global",
     "price": "R$ 199,30",
     "status": "purchased",
-    "first_seen_at": "2026-11-29T10:10:00-03:00",
-    "last_seen_at": "2026-11-29T10:10:00-03:00"
-  },
-  {
-    "url": "https://www.ebay.com/itm/820179257913",
-    "title": "Wilson Clash 100 (preta e vermelha)",
-    "brand": "Wilson",
-    "store": "eBay",
-    "region": "Marketplace global",
-    "price": "R$ 222,00",
-    "status": "reported",
     "first_seen_at": "2026-11-29T10:10:00-03:00",
     "last_seen_at": "2026-11-29T10:10:00-03:00"
   },

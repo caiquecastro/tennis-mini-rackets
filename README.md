@@ -64,10 +64,12 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (90)
+## 🔎 Últimas ofertas inéditas encontradas (92)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
+| [Dunlop Biomimetic 300 Mini (preta e vermelha, grip preto, nova com etiqueta) em dupla com a Biomimetic 500 já adquirida. Com capas e raqueteiras. Venda avulsa sob consulta](https://www.vinted.fr/items/9866639179-pack-miniraquetas-dunlop) | €15,00 pelo par (€16,45 com taxa Vinted) | Vinted | Europa | 2027-01-01 |
+| [Dunlop Biomimetic M5.0 Mini (preta, branca e amarela, grip claro, com capa, em muito bom estado)](https://www.vinted.fr/items/8928573870-mini-racchetta-da-tennis) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2027-01-01 |
 | [Babolat Pure Drive Team Wimbledon Mini (branca, grip caramelo, variante identificada pela foto, última unidade)](https://www.mercadolivre.com.br/mini-raquete-pure-aero-drive-rafa-wimbledon-presente-tenista-cor-mini-p-drive-wimbledon-tamanho-da-empunhadura-0/p/MLB39290969) | R$ 289,90 | Mercado Livre (Gil Tennis) | Brasil | 2026-12-31 |
 | [Babolat Pure Drive Team Wimbledon Mini (Ref. 741017, branca com detalhes escuros e dourados, grip marrom, 25 cm)](https://www.tennishq.co.uk/products/babolat-mini-pure-drive-team-wimbledon-racket) | £13,99 | Tennis HQ | Reino Unido | 2026-12-31 |
 | [Head Boom MP 2024 Alternate Mini com capa HEAD original (Ref. 289134, lista de desejos; anunciada como "Mini raquette Roland Garros", grip branco no plástico)](https://www.vinted.fr/items/11369833224-mini-raquette-roland-garros) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
@@ -161,4 +163,4 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 
 ---
 
-Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 31/12/2026.
+Veja as regras de busca e memória em [MEMORY.md](MEMORY.md). Atualizado em 01/01/2027.

@@ -64,7 +64,7 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | <img src="photos/wilson-roland-garros-branca.jpg" alt="Wilson Roland Garros" width="72" /> | **Wilson** | Roland Garros | Oficial Roland Garros (branca e saibro) | Branca com topo do aro em laranja-saibro (terracota) e faixas azul-marinho, branca e laranja |
 | <img src="photos/wilson-ultra-roland-garros-2026.webp" alt="Wilson Ultra Roland Garros 2026" width="72" /> | **Wilson** | Ultra Roland Garros 2026 | Oficial Roland Garros 2026 (Ref. WR8450701) | Laranja-saibro (terracota) predominante com detalhes brancos e grip terracota |
 
-## 🔎 Últimas ofertas inéditas encontradas (89)
+## 🔎 Últimas ofertas inéditas encontradas (93)
 
 | Modelo | Preço | Loja | Região | Encontrada em |
 | :--- | :--- | :--- | :--- | :--- |
@@ -74,6 +74,10 @@ Catálogo vivo e memória sincronizada da coleção — atualmente com **35 mini
 | [Wimbledon Vintage 1960s VIP Souvenir Mini Tennis Racket (madeira, encordoada, ~32 cm, UK)](https://www.ebay.com/itm/900189591914) | £65,00 (~R$ 470,65, caiu de £71,00) | eBay | Europa | 2026-12-23 |
 | [Wilson Clash 100 (preta e vermelha)](https://www.ebay.com/itm/820179257913) | US$ 35,00 (~R$ 199,99 ou Oferta direta, caiu de R$ 222,00) | eBay | Marketplace global | 2026-11-29 |
 | [Tecnifibre T-Flash (ATP World Tour) Mini com capa oficial (preta/verde-limão, grip branco, 25 cm)](https://www.vinted.fr/items/9279569007-mini-raquette-de-tennis-decoration) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2027-01-01 |
+| [Dunlop Biomimetic 300 Mini (preta e vermelha, grip preto, nova com etiqueta) em dupla com a Biomimetic 500 já adquirida. Com capas e raqueteiras. Venda avulsa sob consulta](https://www.vinted.fr/items/9866639179-pack-miniraquetas-dunlop) | €15,00 pelo par (€16,45 com taxa Vinted) | Vinted | Europa | 2027-01-01 |
+| [Dunlop Biomimetic M5.0 Mini (preta, branca e amarela, grip claro, com capa, em muito bom estado)](https://www.vinted.fr/items/8928573870-mini-racchetta-da-tennis) | €20,00 (€21,70 com taxa Vinted) | Vinted | Europa | 2027-01-01 |
+| [Babolat Pure Drive Team Wimbledon Mini (branca, grip caramelo, variante identificada pela foto, última unidade)](https://www.mercadolivre.com.br/mini-raquete-pure-aero-drive-rafa-wimbledon-presente-tenista-cor-mini-p-drive-wimbledon-tamanho-da-empunhadura-0/p/MLB39290969) | R$ 289,90 | Mercado Livre (Gil Tennis) | Brasil | 2026-12-31 |
+| [Babolat Pure Drive Team Wimbledon Mini (Ref. 741017, branca com detalhes escuros e dourados, grip marrom, 25 cm)](https://www.tennishq.co.uk/products/babolat-mini-pure-drive-team-wimbledon-racket) | £13,99 | Tennis HQ | Reino Unido | 2026-12-31 |
 | [Head Boom MP (2022/2024 Auxetic) Mini (preta/turquesa, ~25 cm, UK)](https://www.ebay.com/itm/960352615783) | £15,00 (~R$ 108,48 ou Oferta direta, + £17,85 frete) | eBay | Europa | 2026-12-30 |
 | [Wilson Clash v1 Mini Racket (preta/cinza/vermelha, nova na caixa, >10 disponíveis, UK)](https://www.ebay.com/itm/900207190021) | £25,00 (~R$ 180,80 + £15,75 frete) | eBay | Europa | 2026-12-30 |
 | [Dunlop SX 300 Mini (amarela neon/preta, grip branco no plástico, nova)](https://www.vinted.fr/items/11358961028-mini-raquette-dunlop-tennis-neuve-ideale-collection-ou-shooting-photo-bebe-tennis) | €25,00 (€26,95 com taxa Vinted) | Vinted | Europa | 2026-12-30 |
